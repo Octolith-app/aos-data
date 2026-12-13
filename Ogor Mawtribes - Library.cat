@@ -5078,46 +5078,6 @@ Cover, Impassable**</description>
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="error" type="add" value="The Roving Maw can only contain GUTBUSTERS or MAWSEEKERS HEROES.">
-          <conditionGroups>
-            <conditionGroup type="and">
-              <conditions>
-                <condition childId="1be3-6bdd-1bb2-d2e0" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-                <condition childId="b665-bb9e-c89c-ad7d" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="error" type="add" value="Meatfist Mawtribes can only contain GUTBUSTERS HEROES.">
-          <conditionGroups>
-            <conditionGroup type="and">
-              <conditions>
-                <condition childId="4cb4-298b-bb1b-58d1" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-                <condition childId="dc0b-e417-51f4-10f0" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="error" type="add" value="Mawseeker Gollop can only contain MAWSEEKER HEROES.">
-          <conditionGroups>
-            <conditionGroup type="and">
-              <conditions>
-                <condition childId="1be3-6bdd-1bb2-d2e0" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-                <condition childId="b665-bb9e-c89c-ad7d" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="error" type="add" value="Beastclaw Alfrostun can only contain BEASTCLAW HEROES.">
-          <conditionGroups>
-            <conditionGroup type="and">
-              <conditions>
-                <condition childId="1be3-6bdd-1bb2-d2e0" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-                <condition childId="b665-bb9e-c89c-ad7d" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
       </modifiers>
       <profiles>
         <profile name="Anvil of Apotheosis: Ogor Mawtribes Hero" id="6249-8ed3-1e33-6d55" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
