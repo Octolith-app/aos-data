@@ -7756,10 +7756,10 @@ If the target is a **^^Hero^^**, **^^War Machine^^** or **^^Monster^^**, you mus
           <modifiers>
             <modifier field="hidden" type="set" value="false">
               <conditionGroups>
-                <conditionGroup type="or">
+                <conditionGroup type="and">
                   <conditions>
-                    <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="75d6-6995-dfcc-3898" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="75d6-6995-dfcc-3898" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
