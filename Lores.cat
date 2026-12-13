@@ -29053,5 +29053,193 @@ In addition, if the chanting roll was 8+, add 1 to the Attacks characteristic of
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Starborne Warhost Spell Lore" id="c8f7-94c3-b74d-a85d" hidden="false" publicationId="12e3-85f1-9ac8-4b57">
+      <selectionEntries>
+        <selectionEntry name="Celestial Epiphany" id="d5ca-c64f-1f57-249b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="4c7e-acec-1765-353f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="ecd6-2001-8fd4-2b50" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="4c7e-acec-1765-353f" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Celestial Epiphany" id="0304-a9a6-6f08-eb5c" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">5</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Starborne Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">For the rest of the turn, you count as having witnessed 1 additional **asterism** for the purposes of friendly abilities. This effect is cumulative.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Unlimited^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Bastion of The Old Ones" id="f6a0-0db4-c7de-5f23" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a6f6-57b4-dfba-5568" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="a163-4e4e-380f-53d5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="a6f6-57b4-dfba-5568" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Bastion of The Old Ones" id="5c5f-196e-395f-28e0" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Defensive</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Starborne Wizard^^** to cast this spell, pick a friendly **celestial node** within 18&quot; of them to be the target, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn:
+• Friendly **^^Starborne^^** units have **^^Ward (6+)^^** while they are wholly within 6&quot; of the target.
+• While there is a friendly **Saurus Astrolith Bearer** within 3&quot; of the target, friendly **^^Starborne^^** units have **^^Ward (5+)^^** while they are wholly within 6&quot; of the target.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Geomantic Flare" id="d447-1340-209c-15dd" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="cb02-9c92-e934-2641" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="764e-a05f-c144-6676" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="cb02-9c92-e934-2641" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Geomantic Flare" id="79a8-ab42-b38e-804b" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Offensive</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Starborne Wizard^^** to cast this spell, pick a friendly **celestial node** within 3&quot; of them to be the emitter, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Pick either another friendly **celestial node** or a point on the battlefield within 12&quot; of the emitter to be the target. Then, draw a straight line between the target and the emitter. Inflict D3 mortal damage on each enemy unit the line passes across.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Envoys of Tepok Prayer Lore" id="4b44-67c5-d801-1ccc" hidden="false" publicationId="12e3-85f1-9ac8-4b57">
+      <selectionEntries>
+        <selectionEntry name="Obsessive Excoriation" id="39ae-cb44-c00a-9245" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="df13-71be-066c-e07f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="d6a6-7f42-34aa-4f52" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="df13-71be-066c-e07f" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Obsessive Excoriation" id="4b3c-20f6-e47f-3e35" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Defensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Your Hero Phase</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">5</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Pick a friendly **^^Envoys of Tepok Priest^^** to chant this prayer, then pick a visible enemy unit within 18&quot; of them to be the target. If a friendly **^^Priest^^** has already used this ability this turn, you must pick the same enemy unit to be the target. Then, make a chanting roll of D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Pick 1 of the following effects to apply until the start of your next turn:
+• Subtract 1 from hit rolls for the target&apos;s attacks.
+• Subtract 1 from wound rolls for the target&apos;s attacks.
+• Subtract 1 from the Rend characteristic of the target&apos;s weapons.
+
+If the chanting roll was 10+, you can pick all effects instead. The target can be affected by this **^^Prayer^^** ability multiple times but cannot be affected by the same effect more than once at the same time.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Prayer^^**, **^^Unlimited^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Slay the Harbingers" id="9deb-2fc5-b540-25c5" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2a85-8ffc-6fc8-580c" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="cbe3-2549-7828-0c23" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="2a85-8ffc-6fc8-580c" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Slay the Harbingers" id="b2f4-72f2-cf95-7695" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Offensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Your Hero Phase</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Pick a friendly **^^Envoys of Tepok Priest^^** to chant this prayer, pick a visible enemy unit within 12&quot; of them to be the target, then make a chanting roll of D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">If there are no enemy **omens of doom** on the battlefield, the target is an **omen of doom** for the rest of the battle.
+
+Until the start of your next turn, add 1 to hit rolls for combat attacks made by friendly **^^Envoys of Tepok^^** units that target an **omen of doom**. In addition, if the chanting roll was 8+, until the start of your next turn, add 1 to wound rolls for combat attacks made by friendly **^^Envoys of Tepok^^** units that target an **omen of doom**.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Prayer^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Let Tepok Be Our Guide" id="e692-638f-82d6-f4ca" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6e91-e2f0-7493-0ff9" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="ede3-d9a0-5a2a-a8b3" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="6e91-e2f0-7493-0ff9" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Let Tepok Be Our Guide" id="76d0-5ea5-56a9-3999" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Movement</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Your Hero Phase</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Pick a friendly **^^Envoys of Tepok Priest^^** to chant this prayer, pick a visible friendly **^^Envoys of Tepok^^** unit wholly within 12&quot; of them to be the target, then make a chanting roll of D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Add 2&quot; to the Move characteristic of the target for the rest of the turn. In addition, if the chanting roll was a 8+, the target can still use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Run^^** ability this turn.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Prayer^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
