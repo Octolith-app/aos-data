@@ -1,0 +1,1152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Seraphon - Starborne Warhost" id="4e1b-9e89-f346-5d65" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Seraphon - Library" id="df48-1463-b0dc-b594" targetId="18f-620a-1c2f-b6b2" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ravaged Coast" id="f150-6b67-a8b0-b24d" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
+    <catalogueLink name="❖ Lores" id="f42c-2b39-7cde-28f0" importRootEntries="true" targetId="0a11-cd61-2a4e-8e04" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ascension" id="b59a-49cd-2236-f76e" importRootEntries="true" targetId="3a8b-7496-526f-feab" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Blighted Wilds" id="d7de-9958-778a-8a34" importRootEntries="true" targetId="e0ff-dc7c-8795-bfb9" type="catalogue"/>
+  </catalogueLinks>
+  <categoryEntries>
+    <categoryEntry name="1+ Slann Starmaster" id="704e-f976-b04e-d5dd" hidden="true">
+      <constraints>
+        <constraint id="1eaf-46a5-12ac-a896" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
+      </constraints>
+    </categoryEntry>
+    <categoryEntry name="Favoured Spawning" id="241a-50b2-0b7b-e62b" hidden="false">
+      <constraints>
+        <constraint id="167c-05e0-8c56-5583" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="0"/>
+      </constraints>
+      <modifiers>
+        <modifier field="167c-05e0-8c56-5583" type="set" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <localConditionGroups>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="194e-f781-54d9-adfd" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="7be9-7804-2327-66cc" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="772d-26e8-42f5-3658" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="99b2-bafc-6fd0-a0df" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="bbaa-1ccf-525e-26cc" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="0360-bc24-b686-1fe9" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="8ab0-aaf4-b8fc-e85e" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+              </localConditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </categoryEntry>
+    <categoryEntry name="STARBORNE" id="0842-8420-d2f5-026d" hidden="false"/>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink name="Battle Traits: Starborne Warhost" id="e090-e015-737f-3500" hidden="false" import="true" targetId="e5f4-5b46-c69c-5e44" type="selectionEntry">
+      <constraints>
+        <constraint id="9631-9b40-e530-a1e6" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+    </entryLink>
+    <entryLink name="Saurus Astrolith Bearer" id="6c52-8ab7-292e-e075" hidden="false" import="true" targetId="4b2-de6c-326c-97b6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="2de9-3d64-d239-6c01" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="120"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="5f46-bcfd-a27d-752c" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="0a92-fad0-35c9-55f9" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="0058-2af9-5e7b-3ed4" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="3542-29a0-c2d7-3dc0" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="0e62-9276-0ed8-8d37" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="d1fb-0437-56ff-1fa7" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="882c-8df5-f88a-8089" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="241a-50b2-0b7b-e62b"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.fb8b-128-28e4-5e0a" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Scar-Veteran" id="194e-f781-54d9-adfd" hidden="false" import="true" targetId="c8fa-994f-215d-98df" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="7072-6a35-8259-a552" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="7c0b-3959-f8fb-1624" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="29fc-3a92-c2a5-b57c" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="e79f-ff5f-8df0-a91a" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="eafa-4b5e-5d0b-a074" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="4db6-48ea-df75-31cc" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="6cf1-e4e2-9de9-56bd" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="536e-1468-3939-7403" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="241a-50b2-0b7b-e62b"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.fb8b-128-28e4-5e0a" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Oldblood on Carnosaur" id="7be9-7804-2327-66cc" hidden="false" import="true" targetId="21e1-6ffe-85a6-7d9a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="0d1b-c1a6-6b8c-03d4" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="300"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="0a82-0c7b-9493-05e0" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="ca8b-36b8-1f8a-56f9" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="f5ba-cd5d-df38-67aa" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="cd4c-9e61-bdd9-da87" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="2390-0fc0-e564-72c2" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="1be3-bb81-2b50-ab8b" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="021b-a7b7-9a7e-f354" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Scar-Veteran on Aggradon" id="772d-26e8-42f5-3658" hidden="false" import="true" targetId="bbf6-9575-ec45-946e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="cb18-b1d3-223f-d38b" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="130"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="1c35-50b4-b3df-cdff" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="8489-a4b6-7ae4-5f54" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b576-cfc5-225d-2655" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="9fac-6a93-fb1a-e5c3" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="95f8-cd42-3888-4b84" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="d4f4-031e-e789-03c4" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="d99f-2158-2fb1-537d" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="241a-50b2-0b7b-e62b"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.fb8b-128-28e4-5e0a" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Scar-Veteran on Carnosaur" id="99b2-bafc-6fd0-a0df" hidden="false" import="true" targetId="6a0c-795a-49f9-67e9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="6f62-2114-a730-899b" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="260"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="b55e-6250-cfe0-54b9" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="8b66-32b0-7df8-de27" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b1de-6971-9ceb-c2c8" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="9d51-5496-a46d-f094" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="799a-415a-65f9-f6e4" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="9efb-b768-e454-f41b" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="b4d9-1782-0ab2-7120" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Slann Starmaster" id="bbaa-1ccf-525e-26cc" hidden="false" import="true" targetId="5165-b82-49a6-36b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="acf1-9e37-d4d0-3d9e" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+        <categoryLink name="1+ Slann Starmaster" id="94dc-2b97-2f0b-5c7c" hidden="false" primary="false" targetId="704e-f976-b04e-d5dd"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="230"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="81c6-9e9d-421d-4485" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="d9e3-403e-7a91-d4ba" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="aa42-78e1-26c5-0242" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="b29f-d5f3-92fe-3d39" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="f614-a391-44d0-40b2" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="1ba9-8246-e3cd-33b6" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="d90f-aa2e-015c-3e15" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Aggradon Lancers" id="9dca-70b0-f8b2-27cb" hidden="false" import="true" targetId="e485-3d5d-84ae-6f08" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="94e9-13b7-ad4f-4d0e" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="190"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="7638-3ad4-5042-d854" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Paths" id="2974-b9c8-e07a-5c22" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="9a15-fb1e-7d90-26d8" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="7975-7c22-2b0c-2368" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Kroxigor" id="021e-efbe-c016-3c4d" hidden="false" import="true" targetId="9544-33d8-1d69-2be9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="b55f-f7fa-1ba1-7ae1" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="c2d5-393d-24f3-fdcb" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Paths" id="6952-2a33-85b4-579b" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="256d-c9d8-6021-e734" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="5a9e-435f-f4d9-857a" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Kroxigor Warspawned" id="9b71-a0c9-0050-767e" hidden="false" import="true" targetId="a2e4-77e6-9246-b9f4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="f8e8-0570-9e4b-7de3" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="220"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="c223-1a5c-6d1a-9467" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Paths" id="746c-7a40-2d97-07a5" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="191e-8faa-558b-56d1" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="8d9f-9b78-7aa4-19af" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Guard" id="bb95-f1f2-0cdb-0553" hidden="false" import="true" targetId="e16-5c12-f381-3006" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="eea9-c5d2-0788-0704" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="120"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="9dda-9ead-71e1-5e42" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Paths" id="2db3-d21c-2e2d-5842" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="923a-93df-16c2-3ada" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="1b59-bc48-6625-ed32" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Warriors" id="4d74-99f8-90da-7f2a" hidden="false" import="true" targetId="f5a9-66a7-bb69-533f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="cb5a-4112-53f4-5411" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="140"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="071f-d330-8702-2c1a" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Paths" id="9c84-df22-fd8a-c6d7" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="6b9f-ec83-3931-0788" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="1241-6963-fd87-6dbc" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Realmshaper Engine" id="de4b-6f2c-d907-032d" defaultAmount="1" hidden="false" import="true" targetId="dbb9-da98-e92e-b31e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="7a2f-1c1f-8fc5-1f51" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="20"/>
+      </costs>
+    </entryLink>
+    <entryLink name="The Starblood Stalkers" id="e5b3-b860-f0a7-d54c" hidden="false" import="true" targetId="04d2-230d-c311-024f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="0296-664a-75dc-a9cf" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Battle Wounds + Scars" id="ad00-31c4-5d3c-0e83" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="The Jaws of Itzl" id="a372-1c9f-3947-9192" hidden="false" import="true" targetId="6959-3eb1-4769-ee0c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="0a52-55d4-9e4b-e91a" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="120"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Battle Wounds + Scars" id="a264-7734-d51c-7e28" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Oldblood on Carnosaur (Scourge of Ghyran)" id="8ab0-aaf4-b8fc-e85e" hidden="false" import="true" targetId="9a0f-114d-138a-ff72" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="ea37-90e6-f6ea-c17a" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="320"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="b5eb-2049-f4f5-270d" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="a5a0-5443-21b5-5084" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b268-688f-ee0e-dfa8" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="7273-1fe5-91d8-e15e" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="9660-1dec-bea0-395c" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="bf27-94cb-98a4-e6b4" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="f1fa-980e-a7b8-d2e8" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Sunblood Pack" id="ec5e-8728-6066-3440" hidden="false" import="true" targetId="1cbd-7a3b-323b-827e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="8c0e-d7ba-58db-d465" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="150"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="a64e-f2e4-af20-dc77" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2888-8518-0cb2-ea6e" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="61c2-7734-1208-eee5" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="9a2a-c7bc-d4d8-af12" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="1883-0c1b-8a23-ffd5" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="d64e-dde6-db6a-9a06" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="9036-36b2-e4b2-b156" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="241a-50b2-0b7b-e62b"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Saurus Scar-Veteran on Aggradon (Scourge of Aqshy)" id="0e8a-cbe6-7bf4-ca92" hidden="false" import="true" targetId="f0b9-c2bc-44f3-a9ec" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="25df-6da1-6b12-ac68" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="130"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="a633-cee8-0041-8065" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="15fa-8699-614b-6dd4" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="36c5-39de-d420-3cb5" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="425f-8840-8b5d-bfa5" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="b7c6-9f3a-78e8-723d" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="5498-800a-f3ec-8fe9" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="4ec3-3532-cb74-d228" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="241a-50b2-0b7b-e62b"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.fb8b-128-28e4-5e0a" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Slann Starmaster (Scourge of Aqshy)" id="0360-bc24-b686-1fe9" hidden="false" import="true" targetId="f354-afb4-3845-9bfe" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STARBORNE" id="a1c9-58e5-ef62-ce1a" hidden="false" primary="false" targetId="0842-8420-d2f5-026d"/>
+        <categoryLink name="1+ Slann Starmaster" id="6c78-8f74-a68b-a5a1" hidden="false" primary="false" targetId="704e-f976-b04e-d5dd"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="230"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="9aab-df07-a63d-d037" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="97bf-9d84-c476-f3ea" hidden="false" import="true" targetId="b4d1-8335-0c2a-2177" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="73fd-2002-de82-a944" hidden="false" import="true" targetId="02be-1e5c-c56c-d79d" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="4ec6-842b-9e65-adb1" hidden="false" import="true" targetId="bc3f-fa52-9e47-88ac" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="fa3a-a4ca-3af8-8936" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="6eb8-d452-6eab-936c" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="dec5-3aa5-d382-fca4" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.241a-50b2-0b7b-e62b" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+  </entryLinks>
+  <selectionEntries>
+    <selectionEntry name="Manifestation Lore" id="848b-2d1a-a800-9519" defaultAmount="1" hidden="true" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Army Composition" id="f9db-e8e0-7ad9-95ef" hidden="false" primary="true" targetId="ac97-b27c-7e35-7ab9"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="40e8-5717-66a5-6a6f" field="selections" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="a1e0-c611-928e-e8e1" field="selections" scope="self" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Manifestation Lores" id="1355-3dd4-27e9-c010" flatten="true" hidden="false" import="true" targetId="748f-5d65-2d45-95c5" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="de92-2099-fbf7-a156" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Spell Lore" id="3845-7ecb-c532-4212" defaultAmount="1" hidden="true" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Army Composition" id="9e30-bb04-0e87-d3a9" hidden="false" primary="true" targetId="ac97-b27c-7e35-7ab9"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="6c62-4298-4687-c3eb" field="selections" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="c327-de0b-1b04-97ef" field="selections" scope="self" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Spell Lores" id="2f1c-498b-d4f6-17f4" collective="false" flatten="true" hidden="false" import="true" targetId="8aaa-23ec-fc49-2045" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="de92-2099-fbf7-a156" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry name="Battle Traits: Starborne Warhost" id="e5f4-5b46-c69c-5e44" hidden="false" import="true" publicationId="12e3-85f1-9ac8-4b57" type="upgrade">
+      <profiles>
+        <profile name="Stellar Conjunction" id="8ff1-2c16-75f6-4617" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Deployment Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick 1 of the following star maps to shine on the battlefield for the rest of the battle. The long and short edges of the star map align with the long and short edges of the battlefield. You can choose the orientation of the star map. Set up a flat 40mm **celestial node** in each of the locations depicted on the star map you picked.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Quetzl&apos;s Defiance" id="a91c-fbe6-9e80-e078" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can use this ability if you have not used any other **^^Asterism^^** abilities this turn. Pick 2 friendly **celestial nodes**. Draw a straight line between the closest points of those **celestial nodes** and pick up to 3 friendly **^^Starborne^^** units the line passes across to be targets.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Subtract 1 from the Rend characteristic of weapons used for attacks that target those units until the start of your next turn.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Sotek&apos;s Hunger" id="0c52-57eb-0f10-ec4a" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can use this ability if you have not used any other **^^Asterism^^** abilities this turn. Pick 2 friendly **celestial nodes**. Draw a straight line between the closest points of those **celestial nodes** and pick up to 3 friendly **^^Starborne^^** units the line passes across to be targets.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to wound rolls for the targets&apos; combat attacks until the start of your next turn.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Xholankha&apos;s Wanderings" id="04c4-1279-e45b-1683" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can use this ability if you have not used any other **^^Asterism^^** abilities this turn. Pick a friendly **^^Starborne^^** unit wholly within 9&quot; of a friendly **celestial node** to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove the target from the battlefield and set it up again wholly within 6&quot; of a different **celestial node** and more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Artefacts of Power" id="b4d1-8335-0c2a-2177" hidden="false">
+      <constraints>
+        <constraint id="3175-74e3-3a0e-6c3b" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="922d-fb26-0948-9078" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="3e83-b144-9e3f-53f1" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c33c-9b5a-845b-61a4" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="3175-74e3-3a0e-6c3b" type="set" value="-1">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Starborne Warhost Artefacts of Power" id="f819-0b2f-7545-5eac" hidden="false">
+          <rules>
+            <rule name="Enhancement Restrictions" id="e88e-f634-947d-d80b" hidden="true">
+              <description>**^^Hero^^** only</description>
+            </rule>
+          </rules>
+          <selectionEntries>
+            <selectionEntry name="Nexus Bore" id="a21e-e165-975c-fff3" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a10b-e62a-7720-cd5d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Nexus Bore" id="c781-d428-6d6e-27b9" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                  <attributes>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                  </attributes>
+                  <characteristics>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **celestial node** within 3&quot; of this unit to be the source. Then, pick up to 3 friendly **^^Starborne^^** units wholly within 12&quot; of the source to be the targets.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove the source from the battlefield. For the rest of the turn, the targets&apos; melee weapons have **Crit (2 Hits)**, including **Companion** weapons.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Heroic Traits" id="f219-c9af-2c1f-d72a" hidden="false">
+      <constraints>
+        <constraint id="88a0-183a-fb6e-353a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="1440-4774-dd59-739f" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="3a05-09a7-ffcc-1020" flatten="true" hidden="false" import="true" targetId="c437-e34c-5e1c-95e6" type="selectionEntryGroup"/>
+        <entryLink name="Heroic Traits" id="5daa-0ffd-c1b1-0b7f" hidden="false" import="true" targetId="59df-5a5c-f4ee-ab6e" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="88a0-183a-fb6e-353a" type="set" value="-1">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Starborne Warhost Heroic Traits" id="465c-c296-2878-05db" hidden="false">
+          <rules>
+            <rule name="Enhancement Restrictions" id="2757-40f7-b980-6645" hidden="true">
+              <description>**^^Hero^^** only</description>
+            </rule>
+          </rules>
+          <selectionEntries>
+            <selectionEntry name="Avatar of Cosmic Order" id="070c-425a-1491-5d79" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="4d36-c6da-8254-2056" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Avatar of Cosmic Order" id="422f-3aba-d5eb-e382" hidden="false" publicationId="12e3-85f1-9ac8-4b57" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                  <attributes>
+                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
+                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                  </attributes>
+                  <characteristics>
+                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is not a **^^Wizard^^**, it can use the &apos;Unbind&apos; and &apos;Banish Manifestation&apos; abilities as if it had **^^Wizard (1)^^**. Otherwise, add 1 to casting rolls for this unit.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spell Lores" id="8aaa-23ec-fc49-2045" flatten="true" hidden="false">
+      <constraints>
+        <constraint id="cf74-52db-9ac2-fe97" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry name="Spell Lore: Starborne Warhost" id="e47c-669a-0148-de3f" hidden="false" import="true" publicationId="12e3-85f1-9ac8-4b57" type="upgrade">
+          <constraints>
+            <constraint id="bbfd-ba10-da60-a0e2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Starborne Warhost Spell Lore" id="7e72-3101-b691-8fb3" hidden="false" import="true" targetId="c8f7-94c3-b74d-a85d" type="selectionEntryGroup">
+              <constraints>
+                <constraint id="58e0-b777-1704-6709" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="f1bb-5145-99aa-0428" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Battle Wounds + Scars" id="bc3f-fa52-9e47-88ac" collapsible="true" hidden="true">
+      <entryLinks>
+        <entryLink name="Ravaged Coast Battle Scars" id="6498-e5e4-c914-c3d9" flatten="true" hidden="false" import="true" targetId="5559-80df-ba01-66a7" type="selectionEntryGroup"/>
+        <entryLink name="Blighted Wilds Battle Scars" id="2b24-0c43-6667-464a" hidden="false" import="true" targetId="374e-3b5e-1810-b56a" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                <condition childId="1bed-ddb5-0c50-16d2" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Battle Wounds" id="27fc-85bc-b7f7-321d" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="Drained" id="3190-f570-cb96-ac2f" hidden="true" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a3e0-6b71-6c1f-8a76" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Paths" id="02be-1e5c-c56c-d79d" hidden="true">
+      <constraints>
+        <constraint id="1eb3-fb17-29d1-c984" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Ravaged Coast Paths" id="6c2c-f0f0-d459-d07b" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
+        <entryLink name="Ascension Paths" id="956c-6cc6-aa01-2b3d" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
+        <entryLink name="Blighted Wilds Paths" id="080e-d29a-0683-9853" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>
