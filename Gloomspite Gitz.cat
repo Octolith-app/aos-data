@@ -3672,9 +3672,9 @@
 If this unit is a non-**^^Troggoth^^** unit, add 1 to wound rolls for its attacks for the rest of the turn.
 
 If this unit is a **^^Troggoth^^**, pick 1 of the following effects to apply for the rest of the turn:
-&amp;#8226; Set the Damage characteristic of this unit&apos;s **Colossal Boulder Club** to 6.
-&amp;#8226; Set the Damage characteristic of this unit&apos;s **Throwin&apos; Boulders** to 3.
-&amp;#8226; Set the Attacks characteristic of this unit&apos;s **Noxious Vomit** to 3.</characteristic>
+• Set the Damage characteristic of this unit&apos;s **Colossal Boulder Club** to 6.
+• Set the Damage characteristic of this unit&apos;s **Throwin&apos; Boulders** to 3.
+• Set the Attacks characteristic of this unit&apos;s **Noxious Vomit** to 3.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
