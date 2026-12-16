@@ -6321,9 +6321,9 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
           </modifiers>
           <rules>
             <rule name="Base Size" id="80b2-19cf-05ed-a9a3" hidden="true">
-              <description>3/13 32mm (Champion)
+              <description>1/13 32mm (Champion)
 2/13 28.5mm
-5/13 25mm</description>
+7/13 25mm</description>
             </rule>
           </rules>
           <selectionEntries>

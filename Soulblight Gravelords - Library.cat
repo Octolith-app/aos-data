@@ -1735,7 +1735,7 @@ More than 1 effect can apply to a unit at the same time; however, each effect c
           </constraints>
           <rules>
             <rule name="Base Size" id="74fb-6cf3-271a-bf98" hidden="true">
-              <description>40mm</description>
+              <description>32mm</description>
             </rule>
           </rules>
           <selectionEntries>

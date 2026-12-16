@@ -3181,6 +3181,7 @@
         <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="2377-2513-f53e-420e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="507d-84e1-cddf-c719" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="0ee5-86d4-04c2-b510" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="6166-3fea-9d27-21ae" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
@@ -3233,6 +3234,7 @@
         <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="c7b4-ee89-4bb5-4b22" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="fc6e-7daf-61b7-399f" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="3513-02f4-0b9c-b0c5" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="c88f-bcae-f3c9-fd24" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
@@ -3285,6 +3287,7 @@
         <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="986f-07ae-07e7-4ec4" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="cfae-787f-e126-554b" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="176c-5c38-dd17-30c9" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="9ae1-2df9-4398-7701" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>

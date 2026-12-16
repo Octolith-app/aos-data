@@ -95,6 +95,33 @@
                     <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
                   </conditions>
                 </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="74d6-aac6-649e-4b16" childName="Arch-Warlock" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+              </localConditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </categoryEntry>
+    <categoryEntry name="Skryre Skaven Overclaw" id="16b6-a465-dcc5-4e4a" hidden="false">
+      <constraints>
+        <constraint id="4d83-8a2b-7589-41f3" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="0"/>
+      </constraints>
+      <modifiers>
+        <modifier field="4d83-8a2b-7589-41f3" type="set" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <localConditionGroups>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="74d6-aac6-649e-4b16" childName="Arch-Warlock" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
               </localConditionGroups>
             </conditionGroup>
           </conditionGroups>
@@ -129,6 +156,7 @@
           </conditionGroups>
           <modifiers>
             <modifier field="category" type="add" value="649-9363-e350-48f4"/>
+            <modifier field="category" type="add" value="16b6-a465-dcc5-4e4a"/>
           </modifiers>
         </modifierGroup>
         <modifierGroup type="and">
@@ -192,6 +220,7 @@
           </conditionGroups>
           <modifiers>
             <modifier field="category" type="add" value="649-9363-e350-48f4"/>
+            <modifier field="category" type="add" value="16b6-a465-dcc5-4e4a"/>
           </modifiers>
         </modifierGroup>
         <modifierGroup type="and">
@@ -199,6 +228,7 @@
             <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
           </conditions>
           <modifiers>
+            <modifier affects="self.entries.recursive.16b6-a465-dcc5-4e4a" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
             <modifier affects="self.entries.recursive.da36-ed81-79fe-ca75" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
             <modifier affects="self.entries.recursive.cc9e-6c32-4cd0-9f99" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
           </modifiers>
@@ -1020,6 +1050,7 @@
           </conditionGroups>
           <modifiers>
             <modifier field="category" type="add" value="649-9363-e350-48f4"/>
+            <modifier field="category" type="add" value="16b6-a465-dcc5-4e4a"/>
           </modifiers>
         </modifierGroup>
         <modifierGroup type="and">
@@ -2203,6 +2234,7 @@
           </conditionGroups>
           <modifiers>
             <modifier field="category" type="add" value="649-9363-e350-48f4"/>
+            <modifier field="category" type="add" value="16b6-a465-dcc5-4e4a"/>
           </modifiers>
         </modifierGroup>
         <modifierGroup type="and">

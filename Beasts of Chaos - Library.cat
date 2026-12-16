@@ -1532,7 +1532,7 @@
           </constraints>
           <rules>
             <rule name="Base Size" id="1114-2988-b729-28b5" hidden="true">
-              <description>190x92mm</description>
+              <description>120x92mm</description>
             </rule>
           </rules>
           <selectionEntries>

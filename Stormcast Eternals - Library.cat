@@ -7492,7 +7492,7 @@ If the unit on the platform is removed from the battlefield, immediately remove
           </constraints>
           <rules>
             <rule name="Base Size" id="25f5-d3c7-3f04-fc3d" hidden="true">
-              <description>40mm</description>
+              <description>50mm</description>
             </rule>
           </rules>
           <selectionEntries>

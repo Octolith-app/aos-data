@@ -5936,6 +5936,11 @@ At the end of the turn, any unspent **charmed fate points** are lost.</character
             <constraint id="6276-a2b5-5495-995d" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="4b3c-75e4-2268-8f71" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
+          <rules>
+            <rule name="Base Size" id="c7e4-e79f-16a5-4cd3" hidden="true">
+              <description>40mm</description>
+            </rule>
+          </rules>
           <selectionEntries>
             <selectionEntry name="Hamilcar&apos;s Halberd" id="bf2d-e959-3a19-a00b" hidden="false" import="true" type="upgrade">
               <constraints>

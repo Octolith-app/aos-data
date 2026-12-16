@@ -5686,7 +5686,7 @@ next turn:
           </modifiers>
           <rules>
             <rule name="Base Size" id="69c9-fb68-92b4-c5fd" hidden="true">
-              <description>25mm</description>
+              <description>28.5mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -5730,8 +5730,8 @@ next turn:
           <rules>
             <rule name="Base Size" id="8ae4-50e4-1d4e-3f7b" hidden="true">
               <description>1/11 40mm
-3/11 28.5mm
-2/11 25mm</description>
+3/11 32mm
+2/11 28.5mm</description>
             </rule>
           </rules>
           <selectionEntries>
