@@ -1628,7 +1628,7 @@
     <entryLink name="Regiment of Renown: The Coven of Thryx" id="9a89-ef6b-be66-10b2" hidden="false" import="true" targetId="150d-a90c-85bb-d589" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: The Sorrowmourn Choir" id="6269-74a1-b000-ef89" hidden="false" import="true" targetId="7a14-7d1b-7e8f-6588" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: The Summerking&apos;s Entourage" id="0419-756b-ca1d-0f13" hidden="false" import="true" targetId="283d-b204-eddd-ec7e" type="selectionEntry"/>
-    <entryLink name="Regiment of Renown: The Sterneiste Garrison" id="d2a9-3c08-bed1-3fbd" hidden="false" import="true" targetId="e5a4-b5eb-ef83-f29d" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: The Sternieste Garrison" id="d2a9-3c08-bed1-3fbd" hidden="false" import="true" targetId="e5a4-b5eb-ef83-f29d" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Veremord&apos;s Shamblers" id="205e-83e4-8b38-c371" hidden="false" import="true" targetId="f74-33b3-d9a8-3e46" type="selectionEntry"/>
     <entryLink name="Snarlboss" id="efa3-624a-c6b2-d6f8" hidden="true" import="true" targetId="45fe-9a6e-85fa-1506" type="selectionEntry">
       <categoryLinks>
@@ -2663,7 +2663,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Regiment of Renown: The Beast of Castle Sterneiste" id="c995-cfbf-2df9-499a" hidden="false" import="true" targetId="1aca-f058-8928-7317" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: The Beast of Castle Sternieste" id="c995-cfbf-2df9-499a" hidden="false" import="true" targetId="1aca-f058-8928-7317" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Blades of the Hollow King" id="3c7d-2d9a-c773-c63e" hidden="false" import="true" targetId="af08-07a2-a744-868a" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Da Hurtlin&apos; Hogz" id="4677-17eb-a645-9a23" hidden="false" import="true" targetId="0a1b-4e4d-ca7b-f5cc" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Da Kountin Krew" id="7b02-e9fb-6c26-4a00" hidden="false" import="true" targetId="a710-286f-6cf9-e552" type="selectionEntry"/>
@@ -5105,7 +5105,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: The Sterneiste Garrison" id="e5a4-b5eb-ef83-f29d" defaultAmount="0" hidden="true" import="true" publicationId="27d9-b0c5-1ecc-ba2f" type="upgrade">
+    <selectionEntry name="Regiment of Renown: The Sternieste Garrison" id="e5a4-b5eb-ef83-f29d" defaultAmount="0" hidden="true" import="true" publicationId="27d9-b0c5-1ecc-ba2f" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="f4bc-f76f-3ab8-362a" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
@@ -7135,7 +7135,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: The Beast of Castle Sterneiste" id="1aca-f058-8928-7317" defaultAmount="0" hidden="true" import="true" publicationId="e3a0-cfae-cbb3-0215" type="upgrade">
+    <selectionEntry name="Regiment of Renown: The Beast of Castle Sternieste" id="1aca-f058-8928-7317" defaultAmount="0" hidden="true" import="true" publicationId="e3a0-cfae-cbb3-0215" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="1776-144a-8d11-3b3d" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>

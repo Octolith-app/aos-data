@@ -3516,8 +3516,9 @@ Each time a visible enemy unit within 12&quot; of this unit is destroyed, roll 
           </constraints>
           <rules>
             <rule name="Base Size" id="0145-9891-98f2-dafd" hidden="true">
-              <description>3/5 32mm
-2/8 25mm</description>
+              <description>1/5 32mm
+2/5 28.5mm
+2/5 25mm</description>
             </rule>
           </rules>
           <selectionEntries>

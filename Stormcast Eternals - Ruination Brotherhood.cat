@@ -493,7 +493,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="8674-9394-41e2-8208" type="set" value="1"/>
@@ -561,7 +561,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="1cbd-7f2d-444b-cedd" type="set" value="1"/>
@@ -629,7 +629,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="8198-4ce7-a670-d860" type="set" value="1"/>
@@ -697,7 +697,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="d376-f407-6ddc-aa88" type="set" value="1"/>
@@ -765,7 +765,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="55b4-c4ce-7e00-5ba6" type="set" value="1"/>
@@ -833,7 +833,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="325b-e922-d1dd-6a98" type="set" value="1"/>
@@ -901,7 +901,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="4bbc-22cf-5123-4e7b" type="set" value="1"/>
@@ -969,7 +969,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="02b7-2a63-792b-9d4f" type="set" value="1"/>
@@ -1099,7 +1099,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="76b3-1305-138e-4f3a" type="set" value="1"/>
@@ -1166,7 +1166,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="499a-001f-0caa-11de" type="set" value="1"/>
@@ -1231,7 +1231,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="5f3e-f32f-4eb2-1f00" type="set" value="1"/>
@@ -1298,7 +1298,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="5c87-8927-cd33-bb15" type="set" value="1"/>
@@ -1361,7 +1361,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="b37f-c2cc-4416-fccc" type="set" value="1"/>
@@ -1426,7 +1426,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="928f-dc94-8a2e-2fce" type="set" value="1"/>
@@ -1608,7 +1608,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="3d8b-deaa-dc36-5313" type="set" value="1"/>
@@ -1676,7 +1676,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="7d90-542b-2a18-ec98" type="set" value="1"/>
@@ -1858,7 +1858,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="de90-bdfe-1cd3-612c" type="set" value="1"/>
@@ -2107,7 +2107,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WARRIOR CHAMBER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="94a8-e786-4b45-1c16" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="187f-b2fa-2619-78a1" type="set" value="1"/>

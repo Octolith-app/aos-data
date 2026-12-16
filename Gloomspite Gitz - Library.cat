@@ -4625,7 +4625,7 @@ Cover, Impassable**</description>
           </constraints>
           <rules>
             <rule name="Base Size" id="d3a1-7302-4ab3-32cb" hidden="true">
-              <description>50mm</description>
+              <description>25mm</description>
             </rule>
           </rules>
           <selectionEntries>

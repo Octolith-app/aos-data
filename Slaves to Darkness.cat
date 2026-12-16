@@ -1799,7 +1799,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="1107-3203-b317-dce0" type="set" value="1"/>
@@ -1905,7 +1905,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="ec7c-ba17-c45f-676e" type="set" value="1"/>
@@ -2068,7 +2068,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="51fb-4f13-0875-46b4" type="set" value="1"/>
@@ -2229,7 +2229,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="1d63-9dcb-42c7-4d46" type="set" value="1"/>
@@ -2335,7 +2335,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="62d3-a89c-202b-637c" type="set" value="1"/>

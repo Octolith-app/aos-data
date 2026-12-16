@@ -1480,7 +1480,7 @@
         <forceEntryLink name="Snerk&apos;s Trogg-fer-Hire" id="be3b-344c-9ca1-780a" hidden="false" targetId="9d39-ae0e-afc9-f982" type="forceEntry"/>
         <forceEntryLink name="Squires of the Everchosen" id="ca57-76e1-a906-0e75" hidden="false" targetId="2b2d-a5c6-4595-5468" type="forceEntry"/>
         <forceEntryLink name="Krong the Club" id="e9ed-ab9f-6c5f-344a" hidden="false" targetId="799b-bee1-49a7-aa3a" type="forceEntry"/>
-        <forceEntryLink name="The Beast of Castle Sterneiste" id="182d-a1c0-f9ad-aed9" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
+        <forceEntryLink name="The Beast of Castle Sternieste" id="182d-a1c0-f9ad-aed9" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
         <forceEntryLink name="The Blacktalons" id="532a-a1f5-ebcd-686c" hidden="false" targetId="bced-df96-fcc3-5cf6" type="forceEntry"/>
         <forceEntryLink name="The Coven of Thryx" id="a4ad-e59d-955d-c951" hidden="false" targetId="6f98-8771-7752-c86e" type="forceEntry"/>
         <forceEntryLink name="The Exiled One" id="6643-21a4-92ed-83cc" hidden="false" targetId="db1a-c813-3bde-2f05" type="forceEntry"/>
@@ -1490,7 +1490,7 @@
         <forceEntryLink name="The Red Revelation" id="5ed1-c9dd-67c8-1ce7" hidden="false" targetId="fd9c-4b58-82d1-d251" type="forceEntry"/>
         <forceEntryLink name="The Shinestealaz" id="7c94-4e23-2162-8703" hidden="false" targetId="11e8-d326-7125-4e5e" type="forceEntry"/>
         <forceEntryLink name="The Sorrowmourn Choir" id="b66a-d59b-e286-9262" hidden="false" targetId="60b7-2797-5b4-8101" type="forceEntry"/>
-        <forceEntryLink name="The Sterneiste Garrison" id="4366-0c9f-c399-7e1c" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
+        <forceEntryLink name="The Sternieste Garrison" id="4366-0c9f-c399-7e1c" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
         <forceEntryLink name="The Summerking&apos;s Entourage" id="3e5c-1e48-fe54-a749" hidden="false" targetId="de70-1b54-66b4-c010" type="forceEntry"/>
         <forceEntryLink name="Valnir&apos;s Stormwing" id="84c3-0b01-d581-882a" hidden="false" targetId="2eec-326e-528c-8473" type="forceEntry"/>
         <forceEntryLink name="Veremord&apos;s Shamblers" id="e0c9-bfb8-4ce5-3ffe" hidden="false" targetId="c43c-4ed-d97a-b72" type="forceEntry"/>
@@ -2837,7 +2837,7 @@
         <forceEntryLink name="Snerk&apos;s Trogg-fer-Hire" id="bbcf-124f-3cf4-0f47" hidden="false" targetId="9d39-ae0e-afc9-f982" type="forceEntry"/>
         <forceEntryLink name="Squires of the Everchosen" id="67a3-3f5e-63f9-cbe8" hidden="false" targetId="2b2d-a5c6-4595-5468" type="forceEntry"/>
         <forceEntryLink name="Krong the Club" id="b59f-7caf-b62a-79c9" hidden="false" targetId="799b-bee1-49a7-aa3a" type="forceEntry"/>
-        <forceEntryLink name="The Beast of Castle Sterneiste" id="0d80-bcc2-5d87-6f56" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
+        <forceEntryLink name="The Beast of Castle Sternieste" id="0d80-bcc2-5d87-6f56" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
         <forceEntryLink name="The Blacktalons" id="2a24-16f9-ecdd-4241" hidden="false" targetId="bced-df96-fcc3-5cf6" type="forceEntry"/>
         <forceEntryLink name="The Coven of Thryx" id="4bd6-1b4d-9c07-fd67" hidden="false" targetId="6f98-8771-7752-c86e" type="forceEntry"/>
         <forceEntryLink name="The Exiled One" id="0628-6b56-25e6-101a" hidden="false" targetId="db1a-c813-3bde-2f05" type="forceEntry"/>
@@ -2847,7 +2847,7 @@
         <forceEntryLink name="The Red Revelation" id="6798-414a-a6d8-1299" hidden="false" targetId="fd9c-4b58-82d1-d251" type="forceEntry"/>
         <forceEntryLink name="The Shinestealaz" id="802c-1cf6-808d-c3e1" hidden="false" targetId="11e8-d326-7125-4e5e" type="forceEntry"/>
         <forceEntryLink name="The Sorrowmourn Choir" id="d79d-7f4d-5b09-b213" hidden="false" targetId="60b7-2797-5b4-8101" type="forceEntry"/>
-        <forceEntryLink name="The Sterneiste Garrison" id="262c-ac07-89b5-d79d" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
+        <forceEntryLink name="The Sternieste Garrison" id="262c-ac07-89b5-d79d" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
         <forceEntryLink name="The Summerking&apos;s Entourage" id="d51c-1060-fd57-cd0f" hidden="false" targetId="de70-1b54-66b4-c010" type="forceEntry"/>
         <forceEntryLink name="Valnir&apos;s Stormwing" id="df5f-9bf1-8e4f-ef11" hidden="false" targetId="2eec-326e-528c-8473" type="forceEntry"/>
         <forceEntryLink name="The Horror of Hallow&apos;s Watch" id="2e68-9c94-e6e7-9134" hidden="false" targetId="efb1-eac2-1024-e0cb" type="forceEntry"/>
@@ -7159,7 +7159,7 @@
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
         </forceEntryLink>
-        <forceEntryLink name="The Beast of Castle Sterneiste" id="5620-918e-9fad-3f92" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry">
+        <forceEntryLink name="The Beast of Castle Sternieste" id="5620-918e-9fad-3f92" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry">
           <modifiers>
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
@@ -7209,7 +7209,7 @@
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
         </forceEntryLink>
-        <forceEntryLink name="The Sterneiste Garrison" id="d986-9993-19fe-4b30" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry">
+        <forceEntryLink name="The Sternieste Garrison" id="d986-9993-19fe-4b30" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry">
           <modifiers>
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
@@ -8207,7 +8207,7 @@
         </modifier>
       </modifiers>
     </forceEntry>
-    <forceEntry name="The Sterneiste Garrison" id="9030-4036-8c77-84e5" hidden="true">
+    <forceEntry name="The Sternieste Garrison" id="9030-4036-8c77-84e5" hidden="true">
       <categoryLinks>
         <categoryLink name="HERO" id="dc85-4afa-e200-8b30" hidden="false" targetId="6e72-1656-d554-528a"/>
         <categoryLink name="INFANTRY" id="4423-53ea-29df-1897" hidden="false" targetId="75d6-6995-dfcc-3898"/>
@@ -9308,7 +9308,7 @@
         </modifier>
       </modifiers>
     </forceEntry>
-    <forceEntry name="The Beast of Castle Sterneiste" id="6e65-4c2e-132e-4c1e" hidden="true">
+    <forceEntry name="The Beast of Castle Sternieste" id="6e65-4c2e-132e-4c1e" hidden="true">
       <categoryLinks>
         <categoryLink name="HERO" id="d0d6-6edc-ebc7-aaff" hidden="false" targetId="6e72-1656-d554-528a"/>
         <categoryLink name="INFANTRY" id="5a2b-fef2-2c51-b6b2" hidden="false" targetId="75d6-6995-dfcc-3898"/>
@@ -13936,7 +13936,7 @@
         <forceEntryLink name="Snerk&apos;s Trogg-fer-Hire" id="7a97-dfb2-8ab4-97bc" hidden="false" targetId="9d39-ae0e-afc9-f982" type="forceEntry"/>
         <forceEntryLink name="Squires of the Everchosen" id="407c-0cc7-ca76-2514" hidden="false" targetId="2b2d-a5c6-4595-5468" type="forceEntry"/>
         <forceEntryLink name="Krong the Club" id="07fb-fcc1-43ca-33e7" hidden="false" targetId="799b-bee1-49a7-aa3a" type="forceEntry"/>
-        <forceEntryLink name="The Beast of Castle Sterneiste" id="65ae-8d13-fb3a-df8a" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
+        <forceEntryLink name="The Beast of Castle Sternieste" id="65ae-8d13-fb3a-df8a" hidden="false" targetId="6e65-4c2e-132e-4c1e" type="forceEntry"/>
         <forceEntryLink name="The Blacktalons" id="87bf-bf7f-fd19-2fdf" hidden="false" targetId="bced-df96-fcc3-5cf6" type="forceEntry"/>
         <forceEntryLink name="The Coven of Thryx" id="b7c9-fa3d-3e71-c2d1" hidden="false" targetId="6f98-8771-7752-c86e" type="forceEntry"/>
         <forceEntryLink name="The Exiled One" id="e067-e47b-1bd9-d993" hidden="false" targetId="db1a-c813-3bde-2f05" type="forceEntry"/>
@@ -13946,7 +13946,7 @@
         <forceEntryLink name="The Red Revelation" id="9537-75e2-27e5-8cc6" hidden="false" targetId="fd9c-4b58-82d1-d251" type="forceEntry"/>
         <forceEntryLink name="The Shinestealaz" id="c4df-827c-e100-1391" hidden="false" targetId="11e8-d326-7125-4e5e" type="forceEntry"/>
         <forceEntryLink name="The Sorrowmourn Choir" id="996b-ff8b-f798-c29f" hidden="false" targetId="60b7-2797-5b4-8101" type="forceEntry"/>
-        <forceEntryLink name="The Sterneiste Garrison" id="f7b7-c673-5562-a341" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
+        <forceEntryLink name="The Sternieste Garrison" id="f7b7-c673-5562-a341" hidden="false" targetId="9030-4036-8c77-84e5" type="forceEntry"/>
         <forceEntryLink name="The Summerking&apos;s Entourage" id="7c5a-3653-13f0-38e4" hidden="false" targetId="de70-1b54-66b4-c010" type="forceEntry"/>
         <forceEntryLink name="Valnir&apos;s Stormwing" id="1ce6-f799-d53c-1c99" hidden="false" targetId="2eec-326e-528c-8473" type="forceEntry"/>
         <forceEntryLink name="The Horror of Hallow&apos;s Watch" id="07cf-2baa-5f64-a8c9" hidden="false" targetId="efb1-eac2-1024-e0cb" type="forceEntry"/>

@@ -1028,7 +1028,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WAR MACHINE (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="f7bc-b618-4b5d-2bae" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="5cc9-8163-ac29-314d" type="set" value="1"/>
@@ -1249,7 +1249,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WAR MACHINE (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="f7bc-b618-4b5d-2bae" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="779e-4ff0-bf8f-6599" type="set" value="1"/>
