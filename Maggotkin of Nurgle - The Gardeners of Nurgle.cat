@@ -72,7 +72,7 @@
         <categoryLink name="GARDENERS OF NURGLE" id="e262-6d5c-db90-3c0b" hidden="false" primary="false" targetId="6094-8e56-5809-99a9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="fef8-ce75-6e49-eb35" hidden="false" import="true" targetId="c69c-2b45-5320-e4c5" type="selectionEntryGroup"/>
@@ -402,7 +402,7 @@
         <categoryLink name="GARDENERS OF NURGLE" id="3936-b3a5-9a9f-cbaa" hidden="false" primary="false" targetId="6094-8e56-5809-99a9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="761d-3192-b535-01c3" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -670,7 +670,7 @@
         <constraint id="056c-5fd2-8ed2-3e82" field="selections" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="290"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="92b8-69be-8583-7392" hidden="false" import="true" targetId="5c8b-0264-518e-724e" type="selectionEntryGroup"/>

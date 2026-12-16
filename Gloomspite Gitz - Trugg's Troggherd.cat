@@ -111,7 +111,7 @@
         <categoryLink name="TRUGG&apos;S TROGGHERD" id="8471-a68a-8640-8acd" hidden="false" primary="false" targetId="d960-e20e-e995-7986"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e50-ee6f-c75b-af46" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -173,7 +173,7 @@
         <categoryLink name="TRUGG&apos;S TROGGHERD" id="5c79-a14c-26e0-17e2" hidden="false" primary="false" targetId="d960-e20e-e995-7986"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="340"/>
+        <cost name="pts" typeId="points" value="320"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="62f8-760f-5255-699b" hidden="false" import="true" targetId="6cf2-b737-c12a-a5b9" type="selectionEntryGroup"/>

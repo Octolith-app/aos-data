@@ -43,7 +43,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="63e3-ceee-f1f8-4d22" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d0d9-b121-6a99-645d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -74,7 +74,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="cddf-b356-cc90-47cf" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="5841-ace5-5640-f836" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -124,7 +124,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="e5a6-8ee3-315f-dedb" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="07f1-03ec-8ad7-a110" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>

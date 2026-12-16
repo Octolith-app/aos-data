@@ -94,7 +94,7 @@
         <categoryLink name="Restrict General" id="5b7b-6201-cdab-0793" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="5c46-c30d-df9a-3ace" hidden="false" import="true" targetId="5646-716f-fd3b-fffe" type="selectionEntryGroup"/>

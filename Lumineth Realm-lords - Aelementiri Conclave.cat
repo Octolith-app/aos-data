@@ -86,7 +86,7 @@
         <categoryLink name="AELEMENTIRI CONCLAVE" id="c3f6-284b-78d2-6c78" hidden="false" primary="false" targetId="cab3-36a3-4dfd-908b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="370"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="2652-ec98-825d-ec49" hidden="false" import="true" targetId="69d2-7b4b-7659-2cbb" type="selectionEntryGroup"/>
@@ -532,7 +532,7 @@
         <categoryLink name="AELEMENTIRI CONCLAVE" id="a548-8f18-da6c-1455" hidden="false" primary="false" targetId="cab3-36a3-4dfd-908b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="d034-5bbc-8058-3a19" hidden="false" import="true" targetId="e73f-aa2e-9185-d641" type="selectionEntryGroup"/>

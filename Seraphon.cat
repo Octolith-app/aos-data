@@ -1666,7 +1666,7 @@
     </entryLink>
     <entryLink name="Slann Starmaster (Scourge of Aqshy)" id="59d9-5914-9644-497c" hidden="false" import="true" targetId="f354-afb4-3845-9bfe" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="e85d-641a-04b7-b020" hidden="false" import="true" targetId="e4fd-c74-e5ab-f18d" type="selectionEntryGroup"/>
@@ -2423,7 +2423,7 @@ Designer&apos;s Note: This is in addition to any other targets you can pick. For
                 <constraint id="0e8b-98fb-c598-8008" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="0"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>

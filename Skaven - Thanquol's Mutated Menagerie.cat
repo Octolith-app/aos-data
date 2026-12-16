@@ -178,7 +178,7 @@
         <categoryLink name="MUTATED MENAGERIE" id="7099-9f60-65a4-0cce" hidden="false" primary="false" targetId="420f-2e14-2ae1-222c"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f13d-5207-7b10-0bb2" hidden="false" import="true" targetId="3c9e-96df-fcd3-acc5" type="selectionEntryGroup"/>

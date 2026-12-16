@@ -159,7 +159,7 @@
         <categoryLink name="PIONEER" id="732c-5315-f0fb-f79c" hidden="false" primary="false" targetId="5bd1-c828-0657-2a56"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="80"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="a142-bf5a-b56c-93fc" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>

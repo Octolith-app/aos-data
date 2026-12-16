@@ -679,7 +679,7 @@
         <categoryLink name="NULL MYRIAD" id="35a6-98f0-9b81-755f" hidden="false" primary="false" targetId="4270-b1fd-ce98-4ee2"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="85d1-440c-e612-a244" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>

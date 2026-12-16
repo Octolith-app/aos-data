@@ -255,7 +255,7 @@
         <categoryLink name="SNOW PEAKS" id="0399-03ea-a95d-6a10" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="9679-74c1-790f-83d6" hidden="false" import="true" targetId="cbc6-9e3a-ff49-844e" type="selectionEntryGroup"/>
@@ -447,7 +447,7 @@
         <categoryLink name="SNOW PEAKS" id="842b-a74b-0d13-92f6" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="aae6-4b6c-b452-a6e5" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -478,7 +478,7 @@
         <categoryLink name="SNOW PEAKS" id="4b4e-7ea6-6f30-0f79" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="e1b9-a9d1-0833-4090" hidden="false" import="true" targetId="cbc6-9e3a-ff49-844e" type="selectionEntryGroup"/>

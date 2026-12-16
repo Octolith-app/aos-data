@@ -191,7 +191,7 @@
         <categoryLink name="CLATTERING PROCESSION" id="b7e7-bde6-5477-f6a8" hidden="false" primary="false" targetId="178b-0d34-12f4-1ada"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="fb5c-ca48-8bda-01ed" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -253,7 +253,7 @@
         <categoryLink name="CLATTERING PROCESSION" id="50b6-ad0f-1fa7-140c" hidden="false" primary="false" targetId="178b-0d34-12f4-1ada"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="b0f4-6be0-c45e-2257" hidden="false" import="true" targetId="a986-4fef-62bd-ea70" type="selectionEntryGroup"/>

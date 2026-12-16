@@ -522,7 +522,7 @@
         <categoryLink name="GORECHOSEN CHAMPIONS" id="6cbe-3a7f-e553-1e20" hidden="false" primary="false" targetId="bc64-5681-43a9-2462"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="922a-8298-0863-3a77" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>

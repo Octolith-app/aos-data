@@ -681,7 +681,7 @@
         <categoryLink name="CHANGE-CULT" id="cee9-41ea-de46-7619" hidden="false" primary="false" targetId="8d28-26f3-a282-2e83"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="ac19-5c7b-b6da-939e" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>

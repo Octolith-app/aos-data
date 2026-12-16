@@ -830,7 +830,7 @@
         <categoryLink name="1+ Slann Starmaster" id="6c78-8f74-a68b-a5a1" hidden="false" primary="false" targetId="704e-f976-b04e-d5dd"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="9aab-df07-a63d-d037" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>

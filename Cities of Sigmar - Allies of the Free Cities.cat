@@ -2460,7 +2460,7 @@
         <constraint id="5028-0533-302b-d119" field="selections" scope="parent" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="8463-dfb7-519d-bc6d" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -2575,7 +2575,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="265e-afa0-b336-1682" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="4ad9-fd8a-9631-6976" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -2685,7 +2685,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="6973-ff49-a455-40eb" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="37e3-6e23-5694-a415" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -2870,7 +2870,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="3118-555b-0d48-7eb4" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="420"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="d89c-40e6-f881-ba75" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -2923,7 +2923,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="5036-b443-c2ac-eac1" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="9ac1-18c1-9fe6-5d54" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>

@@ -456,7 +456,7 @@
     </entryLink>
     <entryLink name="Hobgrot Vandalz" id="c153-564b-3d9f-84e0" hidden="false" import="true" targetId="e3f8-99f7-921e-137a" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="70"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="fc43-f4cd-1be5-1614" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1561,7 +1561,7 @@ If this unit is a **^^Wizard^^**, until the start of your next turn:
                 <constraint id="f917-6164-b8b8-10c8" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>

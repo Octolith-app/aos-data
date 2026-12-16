@@ -67,7 +67,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="48a2-7d04-1397-f473" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="22c0-ff54-1f46-6b31" hidden="false" import="true" targetId="68cf-152c-e7f7-61e3" type="selectionEntryGroup"/>
@@ -192,7 +192,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="e7ec-955d-3348-ded8" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="190"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d356-48ff-d3ac-c4ae" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -314,7 +314,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="d168-eb73-9f01-1f83" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="5f78-3397-9171-b102" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -401,7 +401,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="cb2c-8272-02fe-e336" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="290"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="40f7-8528-d318-f92c" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -452,7 +452,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="da2d-4790-7719-700b" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="220"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0209-51e1-6004-95ff" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
