@@ -3224,7 +3224,7 @@ During the battle, the target gains **Dark Apotheosis** points as follows:
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Weapons used for attacks that target this unit have a maximum Damage characteristic of 1.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the Damage characteristic of weapons used for attacks that target this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

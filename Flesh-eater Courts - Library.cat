@@ -1253,7 +1253,7 @@ While this unit has 10 or more damage points, the Attacks characteristic of it
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 5+:
 • If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.
 • If they declared a **^^Spell^^** or **^^Prayer^^** ability, that spell or prayer fails.
-This reaction can be used more than once per phase but only once per command, **^^Spell^^** ability or **^^Prayer^^** ability.</characteristic>
+This reaction can be used more than once per phase but only once per command, **^^Spell^^** ability or **^^Prayer^^** ability. This unit can use this ability even if it has been destroyed.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1447,8 +1447,7 @@ This reaction can be used more than once per phase but only once per command, **
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Serfs^^** or **^^Knights^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+:
-• If the target is a **^^Serfs^^** unit, return up to 3 slain models to it.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">• If the target is a **^^Serfs^^** unit, return up to 3 slain models to it.
 • If the target is a **^^Knights^^** unit, return 1 slain model to it.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

@@ -1662,13 +1662,13 @@ This unit can be affected by this ability multiple times and the effects are cum
         </profile>
         <profile name="Masters of the Silver Towers" id="65d7-7943-73eb-eff1" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
             <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot end a charge move within 1/2&quot; of a friendly **Argent Shard** that is wholly within 12&quot; of this unit and was set up on the battlefield in the same turn.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Any number of friendly **Argent Shards** can use the &apos;Sorcerous Duplication&apos; ability in the same phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="Arcane Imprisonment" id="bfd6-8c94-ffde-524c" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
@@ -1809,13 +1809,13 @@ This unit can be affected by this ability multiple times and the effects are cum
         </profile>
         <profile name="Masters of the Silver Towers" id="52ed-0540-9465-91c0" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
             <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot end a charge move within 1/2&quot; of a friendly **Argent Shard** that is wholly within 12&quot; of this unit and was set up on the battlefield in the same turn.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Any number of friendly **Argent Shards** can use the &apos;Sorcerous Duplication&apos; ability in the same phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="All Belongs to Tzeentch" id="156c-f17a-1a1d-eaea" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

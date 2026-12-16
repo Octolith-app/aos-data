@@ -3342,11 +3342,6 @@
         <entryLink name="Paths" id="6d51-8277-9bfb-f95f" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
-        <modifier field="points" type="multiply" value="2">
-          <conditions>
-            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
         <modifier field="hidden" type="set" value="true">
           <conditionGroups>
             <conditionGroup type="and">

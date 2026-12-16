@@ -1610,7 +1610,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

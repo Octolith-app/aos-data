@@ -840,7 +840,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • The target is **building momentum** for the rest of the turn.
 • If the target is within 3&quot; of a battlefield edge, remove it from the battlefield and set it up in reserve **beyond the horizon**.
@@ -858,7 +858,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Charge Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **building momentum**, it is no longer **building momentum** and is **getting ready** for the rest of the turn instead.
 • For the rest of the turn, each time the target makes a pile-in move, add 3&quot; to the distance it can move.</characteristic>
@@ -875,7 +875,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Sons of Behemat^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **^^Little^^** and is **getting ready**, it is no longer **getting ready** and has **^^Strike-First^^** for the rest of the turn instead.
 • If the target is **^^Big^^** and is **getting ready**, it is no longer **getting ready**. Instead, either it has **^^Strike-First^^** for the rest of the turn or it is **prepping the big one** for the rest of the turn.</characteristic>
@@ -906,7 +906,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **prepping the big one**, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer **prepping the big one**. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -1327,14 +1327,13 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Realm-shaking Rampages" id="8108-0727-27d6-589b" hidden="false">
       <constraints>
-        <constraint id="96b9-33d9-f523-ce98" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="2589-4fa5-d871-235d" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
       <selectionEntryGroups>
         <selectionEntryGroup name="Realm-shaking Rampages" id="bd92-7246-51a4-b33f" hidden="false">
           <rules>
             <rule name="Enhancement Restrictions" id="2f53-ceae-d7d1-abb7" hidden="true">
-              <description>Non-**^^Unique^^** **^^Big^^** units only. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **^^Rampage^^** abilities in the same turn.</description>
+              <description>Non-**^^Unique^^** **^^Big^^** units only. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **^^Rampage^^** abilities in the same turn. Any number of units can be given a Realm-shaking Rampage.</description>
             </rule>
           </rules>
           <selectionEntries>
