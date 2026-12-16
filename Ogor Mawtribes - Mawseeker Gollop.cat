@@ -429,6 +429,7 @@ The number of **raw ingredients** yielded by a destroyed unit is the Health char
       <entryLinks>
         <entryLink name="Artefacts of Power" id="2264-e73c-7e60-89f6" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="7f79-caeb-3932-8529" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="b820-f2a0-9b68-a9c5" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="d92a-9c0d-0538-4b45" type="set" value="-1">

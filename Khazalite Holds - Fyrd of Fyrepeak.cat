@@ -1260,6 +1260,9 @@
         <constraint id="c360-27a3-e895-dff5" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="0570-534d-bcf6-843b" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="8e76-d755-66a7-60bc" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="c360-27a3-e895-dff5" type="set" value="-1">
           <conditions>

@@ -1921,6 +1921,7 @@ You can have a maximum of 9 **fate points**.</characteristic>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="deca-c49e-1a46-6ca1" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="68b5-90e6-5620-9f58" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="e468-68f0-a40c-d1af" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="41f1-71d9-c822-2f09" type="set" value="-1">

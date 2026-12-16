@@ -5992,6 +5992,7 @@ At the end of the turn, any unspent **charmed fate points** are lost.</character
       <entryLinks>
         <entryLink name="Artefacts of Power" id="751d-7135-8963-7aee" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="94a3-95b5-f75c-9208" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="601d-7e44-7ae2-dcc6" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="8219-5c69-90e2-5bc7" type="set" value="-1">

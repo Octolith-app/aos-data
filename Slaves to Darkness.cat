@@ -3139,6 +3139,7 @@ During the battle, the target gains **Dark Apotheosis** points as follows:
       <entryLinks>
         <entryLink name="Artefacts of Power" id="925e-9907-8eb0-da04" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="9a17-3df6-f4bf-88fa" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2e46-6af0-52cb-5597" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="ef73-17da-2776-e24f" type="set" value="-1">

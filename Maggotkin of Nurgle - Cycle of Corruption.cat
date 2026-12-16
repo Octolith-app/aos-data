@@ -1341,6 +1341,7 @@ If there are no friendly **Feculent Gnarlmaws** on the battlefield, you can set 
       </constraints>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="5871-a121-8332-3703" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="192c-5719-6f58-ecf4" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="b886-dd3f-049b-8e01" type="set" value="-1">

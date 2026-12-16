@@ -3234,6 +3234,9 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its mo
         <constraint id="78f4-9cbe-8ff7-5e5a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="bbb7-1082-ffcc-3b60" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="b1a9-a0a6-09ca-d9c4" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="78f4-9cbe-8ff7-5e5a" type="set" value="-1">
           <conditions>

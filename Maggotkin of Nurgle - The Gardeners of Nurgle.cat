@@ -1000,6 +1000,7 @@
       </constraints>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b89f-dbdc-206b-5da4" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="664c-2647-47c2-afca" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="6281-94d7-d399-34d8" type="set" value="-1">

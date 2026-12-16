@@ -744,6 +744,7 @@ The unit using this ability and the targets:
       <entryLinks>
         <entryLink name="Artefacts of Power" id="1f34-68a7-03c8-3f95" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="76ea-9f89-38ba-2502" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="dd13-2abb-8cf1-0b86" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="ee1f-00ac-0202-5df3" type="set" value="-1">

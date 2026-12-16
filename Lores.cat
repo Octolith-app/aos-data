@@ -14390,7 +14390,7 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Aetherwrought Machineries" id="bb1b-ec1a-df90-a0dd" hidden="true">
+    <selectionEntryGroup name="Aetherwrought Machineries" id="bb1b-ec1a-df90-a0dd" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Aethervoid Pendulum (Scourge of Aqshy)" id="51aa-daf7-cdb2-3627" hidden="false" import="true" targetId="d0c3-b90f-76f1-3303" type="selectionEntry">
           <constraints>
@@ -14733,7 +14733,7 @@ If there is a visible friendly **Chronomantic Cogs** wholly within 12&quot; of t
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Forbidden Power" id="669e-e206-c928-dfe8" hidden="true">
+    <selectionEntryGroup name="Forbidden Power" id="669e-e206-c928-dfe8" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Horrorghast (Scourge of Aqshy)" id="92c5-20df-d4a4-4608" hidden="false" import="true" targetId="aff2-23a0-d8ec-5e94" type="selectionEntry">
           <constraints>
@@ -14984,7 +14984,7 @@ If there is not a friendly **Soulscream Bridge** on the battlefield, set up a **
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Krondspine Incarnate" id="b15e-97b8-7e83-93ca" hidden="true">
+    <selectionEntryGroup name="Krondspine Incarnate" id="b15e-97b8-7e83-93ca" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Krondspine Incarnate of Ghur (Scourge of Aqshy)" id="8f33-a878-6ee6-b204" hidden="false" import="true" targetId="4e05-3d74-a8ea-0cfc" type="selectionEntry">
           <constraints>
@@ -15369,7 +15369,7 @@ If there is not a friendly **Soulscream Bridge** on the battlefield, set up a **
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Morbid Conjuration" id="3eeb-ebe8-5331-7525" hidden="true">
+    <selectionEntryGroup name="Morbid Conjuration" id="3eeb-ebe8-5331-7525" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Malevolent Maelstrom (Scourge of Aqshy)" id="4647-2ee4-db55-365a" hidden="false" import="true" targetId="c43c-8326-0080-5909" type="selectionEntry">
           <constraints>
@@ -15710,7 +15710,7 @@ If there is not a friendly **Soulscream Bridge** on the battlefield, set up a **
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Primal Energy" id="ae59-a320-7e35-8e11" hidden="true">
+    <selectionEntryGroup name="Primal Energy" id="ae59-a320-7e35-8e11" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Emerald Lifeswarm (Scourge of Aqshy)" id="ae82-efaa-44d5-3c93" hidden="false" import="true" targetId="0e40-a1a4-4672-2bea" type="selectionEntry">
           <constraints>
@@ -16007,7 +16007,7 @@ An **Umbral Spellportal** has 2 parts that must be set up within 9&quot; of ea
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Twilit Sorceries" id="a3f1-7c98-ccb7-91d5" hidden="true">
+    <selectionEntryGroup name="Twilit Sorceries" id="a3f1-7c98-ccb7-91d5" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
       <entryLinks>
         <entryLink name="Geminids of Uhl-Gysh (Scourge of Aqshy)" id="796a-0697-1f29-c758" hidden="false" import="true" targetId="5f2b-9672-67fc-3a7e" type="selectionEntry">
           <constraints>

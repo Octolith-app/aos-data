@@ -824,6 +824,7 @@ The **^^Big^^** unit using this **^^Destructive Impulse^^** ability has **^^Stri
       <entryLinks>
         <entryLink name="Artefacts of Power" id="4918-6d32-e049-595a" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="b89e-a33b-ce73-c389" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1c7f-aeef-b31f-0510" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="9dee-52b8-7989-f56d" type="set" value="-1">

@@ -605,6 +605,7 @@ In addition, at the end of this turn, after determining control of objectives, 
       <entryLinks>
         <entryLink name="Artefacts of Power" id="8ec7-4605-1148-2629" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="e501-6c43-fe7d-7d0c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="4d6b-d6e9-69ac-d8fc" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="4968-f8ac-b876-8dde" type="set" value="-1">

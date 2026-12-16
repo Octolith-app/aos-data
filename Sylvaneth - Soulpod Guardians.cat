@@ -624,6 +624,7 @@ Once you have done so, for the rest of the battle, the 3 tree miniatures join to
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0bb3-6349-a216-f721" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="b3c7-5a4b-7aa6-7cd5" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="de87-afaa-a643-2c3c" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c111-9649-56ae-4d5e" type="set" value="-1">

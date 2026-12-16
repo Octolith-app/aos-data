@@ -1984,6 +1984,9 @@ You cannot use any other **^^Ancestral Vow^^** abilities for the rest of the bat
         <constraint id="92bc-5d7b-2986-15d4" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="f74d-5bf7-e394-cd8f" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="5f1e-3e9d-0ff5-3db3" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="92bc-5d7b-2986-15d4" type="set" value="-1">
           <conditions>

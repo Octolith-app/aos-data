@@ -1065,6 +1065,7 @@ The target(s) cannot use **^^Charge^^** abilities for the rest of the turn.</cha
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b241-928b-f253-bb9e" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="e446-c9af-e603-1f88" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1f1f-b4a3-546c-e606" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1988-b857-1ee8-3c88" type="set" value="-1">

@@ -584,6 +584,7 @@ wholly within the **creeping overgrowth** while they are wholly within 6&quot; 
       <entryLinks>
         <entryLink name="Artefacts of Power" id="9c87-0e99-7bcb-0e90" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="0289-e152-3309-2559" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c602-6666-e367-fb91" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="702f-d62f-f8ef-0d5b" type="set" value="-1">

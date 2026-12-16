@@ -903,6 +903,7 @@ During the battle, instead of making a roll from the list below for a friendly *
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e65e-606a-19cd-d45e" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="a4c4-bbc3-6b46-8e9b" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="9974-2150-b48b-ec2d" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f00d-9d68-fe4d-77e8" type="set" value="-1">

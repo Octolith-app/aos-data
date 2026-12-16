@@ -1578,6 +1578,7 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
       <entryLinks>
         <entryLink name="Artefacts of Power" id="f296-3cdf-4534-0a2b" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="2f2f-fb10-5713-6f0c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="288d-f39b-4c27-c110" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="75b3-a230-c39b-d8e2" type="set" value="-1">

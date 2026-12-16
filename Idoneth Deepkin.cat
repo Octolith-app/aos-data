@@ -1406,6 +1406,7 @@ If the target does so, for the rest of the phase, add 1 to the Attacks character
       <entryLinks>
         <entryLink name="Artefacts of Power" id="05ab-1579-acc0-5d06" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="fc63-4624-5e38-9188" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="0bd8-239b-53a0-bbe9" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7e8e-f995-3c86-97df" type="set" value="-1">

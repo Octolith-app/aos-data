@@ -18003,7 +18003,7 @@ When a number of damage points equal to this **^^Manifestation^^**&apos;s Health
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Artefacts of Power" id="2240-a4e6-6cb3-e25a" hidden="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Sparks of Aqshy" id="7711-0731-2d4b-0e44" hidden="true">
+        <selectionEntryGroup name="Sparks of Aqshy" id="7711-0731-2d4b-0e44" hidden="true" publicationId="9e18-bb03-7b60-d4ff">
           <modifiers>
             <modifier field="hidden" type="set" value="false">
               <conditions>

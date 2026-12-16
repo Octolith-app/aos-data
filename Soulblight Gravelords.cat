@@ -2439,6 +2439,7 @@ If it is your movement phase, you can set up the replacement unit more than3&qu
       <entryLinks>
         <entryLink name="Artefacts of Power" id="ca7b-ad35-e073-640a" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="32e4-5bca-5dcc-730c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="cd8e-a3b6-e5e9-7929" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="9dc3-44c2-c56e-dd64" type="set" value="-1">

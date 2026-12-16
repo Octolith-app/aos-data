@@ -972,6 +972,7 @@ While a friendly  **Slaughter Queen on Cauldron of Blood** or **Hag Queen on Ca
       <entryLinks>
         <entryLink name="Artefacts of Power" id="cfc1-7758-700d-5a2b" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="c0d9-a606-4fc8-3ea2" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="e773-2765-fbf0-ba2d" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c08f-075e-b3dc-a2fc" type="set" value="-1">

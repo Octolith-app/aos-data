@@ -1050,6 +1050,7 @@ Then, allocate your **daemonic power points** to friendly non-**^^Hobgrot Helsmi
       <entryLinks>
         <entryLink name="Artefacts of Power" id="9371-54c0-2aba-70f5" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="86ff-581a-9393-0ca4" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="edda-3b94-5394-2117" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c203-b142-f17e-cd21" type="set" value="-1">

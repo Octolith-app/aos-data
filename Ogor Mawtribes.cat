@@ -2001,6 +2001,7 @@ Then, the unit using this ability can make a pile-in move. If the target of this
       <entryLinks>
         <entryLink name="Artefacts of Power" id="330e-4af8-47e4-2de4" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="7b23-f4d2-dec5-fe4b" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2ace-6b9f-5631-f3a7" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1f1e-ab36-eab8-fa06" type="set" value="-1">

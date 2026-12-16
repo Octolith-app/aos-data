@@ -420,6 +420,7 @@ That unit can move 2D6&quot;. It can end that move in combat with any units that
       <entryLinks>
         <entryLink name="Artefacts of Power" id="2e0d-1899-1eb9-0a10" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="cdbf-6e61-7ad3-bd62" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="7b45-c7de-b6ed-6de1" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="175c-c6f3-1727-7e4f" type="set" value="-1">

@@ -2022,6 +2022,7 @@ Designer&apos;s Note: You can use this ability more than once per turn.</charact
       <entryLinks>
         <entryLink name="Artefacts of Power" id="5ea7-af76-5a01-40c7" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="c3ef-929d-5cc8-f0de" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="ba37-f81c-bdff-10da" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="b38a-b9e5-12c0-7056" type="set" value="-1">

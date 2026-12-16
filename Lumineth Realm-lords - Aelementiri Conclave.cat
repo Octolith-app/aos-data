@@ -714,6 +714,7 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
       <entryLinks>
         <entryLink name="Artefacts of Power" id="627b-2187-95b3-3e02" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="2469-ebf9-fc38-7fc9" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="ed87-76d1-afd3-0fc7" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f7e4-195e-f289-af9b" type="set" value="-1">

@@ -4144,6 +4144,7 @@ Subtract 2 from the Damage characteristic of the target&apos;s **Companion** me
       <entryLinks>
         <entryLink name="Artefacts of Power" id="18d0-d5cf-3488-3a32" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="369c-bfb3-a2ab-61f1" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c706-d1d2-4f15-0e85" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7ea6-f5bd-a2d4-fa65" type="set" value="-1">

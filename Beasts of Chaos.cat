@@ -991,6 +991,7 @@ For the rest of the turn, add 1 to charge rolls for that unit.</characteristic>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b862-7889-08d5-0d48" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="b220-7ef5-6a35-85ed" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="943f-ab45-b98d-91ae" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f133-cdad-b5d9-9b5b" type="set" value="-1">

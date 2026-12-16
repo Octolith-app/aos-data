@@ -2256,6 +2256,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="728a-f752-d9fc-724f" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="6592-1263-d40c-e341" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="56ce-0f5f-ce44-49c3" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="d0f1-e829-d8b4-1fce" type="set" value="-1">

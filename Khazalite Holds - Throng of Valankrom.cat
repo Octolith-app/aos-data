@@ -804,6 +804,9 @@
         <constraint id="96c6-ef68-d909-f20e" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="ac64-ee73-bb82-0aee" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="c296-baa0-42cd-06e3" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="96c6-ef68-d909-f20e" type="set" value="-1">
           <conditions>
