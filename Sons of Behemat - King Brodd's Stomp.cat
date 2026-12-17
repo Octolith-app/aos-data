@@ -702,7 +702,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **^^Big^^** or **^^Little^^** model is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3&quot; of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3&quot; of that point that has a lower Health characteristic than that model.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **^^Big^^** unit or **^^Little^^** unit model is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3&quot; of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3&quot; of that point that has a lower Health characteristic than that model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Double Stomp" id="e2d1-bc20-1b5d-b1b3" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

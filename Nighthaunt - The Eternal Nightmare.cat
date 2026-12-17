@@ -1319,7 +1319,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time you declare a **^^Spell^^** ability for a friendly **Nagash** within 18&quot; of this unit, you can measure the range and visibility of that **^^Spell^^** ability from this unit instead of that **Nagash**.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Whenever you declare a **^^Spell^^** ability for a friendly **Nagash** within 18&quot; of this unit, you can measure the range and visibility of that **^^Spell^^** ability from this unit instead of that **Nagash**.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

@@ -136,7 +136,7 @@
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the phase, the following effects apply:
 
 
-• This unit&apos;s combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit rolls of 5+.
+• This unit&apos;s combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit roll of 5+.
 • If the target is destroyed by this unit&apos;s combat attacks this phase, add 1 to the Attacks characteristic of melee weapons used by other friendly **^^Hedonites of Slaanesh Daemon^^** units while they are wholly within 12&quot; of and visible to this unit.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -3222,7 +3222,7 @@ If they **decline**, for the rest of the turn:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Phase (Army), Reaction: Opponent declared a **^^Move^^** ability for a unit within 18&quot; of and visible to this **^^Manifestation^^**</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If that enemy unit does not end the move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on it after the **^^Move^^** ability has been resolved.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If that enemy unit does not end that move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on that enemy unit after the **^^Move^^** ability has been resolved.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

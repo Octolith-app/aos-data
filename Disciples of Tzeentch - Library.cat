@@ -127,7 +127,7 @@
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll, or save roll for a visible friendly **^^Disciples of Tzeentch^^** unit wholly within 12&quot; of this unit, this unit can **engineer the outcome**.
-If the roll would have been a D6 roll, you can use a value of 6 for the roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.</characteristic>
+If the roll would have been a D6 roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.</characteristic>
           </characteristics>
         </profile>
         <profile name="Mastery of Magic" id="3190-ba6f-d691-6ee7" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -1932,8 +1932,8 @@ This unit can be affected by this ability multiple times and the effects are cum
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6&quot; of the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target&apos;s melee weapons have the **Companion** ability for the rest of the turn.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target&apos;s melee weapons have the **Companion** weapon ability for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

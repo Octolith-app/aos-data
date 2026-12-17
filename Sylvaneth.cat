@@ -1390,7 +1390,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The first time this unit would be destroyed, before removing it from play, roll a die. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. **Heal (D3)** this unit.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The first time this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -1843,7 +1843,7 @@ If this unit is not a ^^**Wizard^^**, it can use the &apos;Unbind&apos; ability 
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per battle, Enemy Hero Phase</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy ^^**Hero^^** to be the target.</characteristic>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Halve the target&apos;s Move characteristic the rest of the turn.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Halve the target&apos;s Move characteristic for the rest of the turn.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>

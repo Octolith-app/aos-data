@@ -3947,7 +3947,7 @@ While an enemy unit is within 6&quot; of a **^^Polluted^^** terrain feature, eac
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit from the battlefield and set it up again more than 9&quot; from all enemy units and wholly within 3&quot; of:
 • An objective or terrain feature that has a friendly **Pestilent Pollutant**, or
-• A **^^Polluted^^** terrain feature (see Gelgus Pust&apos;s &apos;Master Contaminator&apos; ability), or
+• A **^^Polluted^^** terrain feature (see Gelgus Pust&apos;s warscroll), or
 • An objective you control</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

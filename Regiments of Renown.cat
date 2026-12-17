@@ -5790,7 +5790,7 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any HeroPhase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (1)** each unit in this Regiment of Renown.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -6159,8 +6159,8 @@ Subtract 3 from the control scores of friendly **^^Krittok&apos;s Clawpack^^** u
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this Regiment of Renown&apos;s **Lord- Aquilor** uses its &apos;Ride the Winds Aetheric&apos; ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets.
-In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this Regiment of Renown&apos;s **Lord-Aquilor** uses its &apos;Ride the Winds Aetheric&apos; ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets.
+In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit**Designer&apos;s Note:** *See the &apos;Astral Compass&apos; ability on the Vanguard-Hunters warscroll to see how an enemy unit can become* **^^Hunted^^**.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7396,7 +7396,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The **^^Aelsling^^** in this Regiment of Renown has a Health characteristic of 17 instead of 14.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The **^^Aelsling^^** has a Health characteristic of 17 instead of 14.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7609,7 +7609,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to hit rolls and wound rolls for units in this Regiment of Renown that target a **^^Sentenced^^** unit.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to hit rolls and wound rolls for units in this Regiment of Renown for attacks that target a **^^Sentenced^^** unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Ethereal" id="f948-d8c0-a9c3-914a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -7652,7 +7652,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
             <characteristic name="Declare" typeId="b77f-7548-840e-c086">If neither **^^War Machine^^** unit in this Regiment of Renown used any **^^shoot^^** abilities this turn, pick an enemy unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="2111-3ca8-61dd-a5f0">For the rest of the turn:
 • While that enemy unit is on the battlefield, the **^^War Machine^^** units in this **^^Regiment of Renown^^** can only pick that enemy unit to be the target of their shooting attacks.
-• Each of those **^^War Machine^^** units counts as if it has 3 **daemonic power points**.
+• Each of those **^^War Machine^^** units counts as if it had 3 **daemonic power points**.
 The first time you use this ability, you can use it without any command points being spent.</characteristic>
             <characteristic name="Keywords" typeId="445d-f443-5448-e7ce"/>
           </characteristics>
@@ -8603,7 +8603,7 @@ Then your opponent must set up the **bewildered target** wholly within 6&quot; o
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Any Turn</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this Regiment of Renown&apos;s **Plaguebearers** unit is wholly within 12&quot; of this unit&apos;s **Feculent Gnarlmaw**, pick that **Plaguebearers** unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this Regiment of Renown&apos;s **Plaguebearers** unit is wholly within 12&quot; of this Regiment of Renown&apos;s **Feculent Gnarlmaw**, pick that **Plaguebearers** unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (1)** the target. If  the target is contesting an objective, you can also return 1 slain model to the target unit.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -8818,7 +8818,7 @@ If this unit is destroyed, before removing it from play, set up the friendly *
 • **Sanctum of Amyntok**
 • **Hyshian Twinstones**
 • **Rune of Petrification**</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished and removed from play. Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Summon^^**, **^^Spell^^**</characteristic>
           </characteristics>
         </profile>

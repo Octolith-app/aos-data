@@ -1061,8 +1061,8 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Any Turn</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If both friendly **^^Twins^^** are within 12&quot; of and visible to each other, pick 1 of them to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove the unit using this ability from the battlefield and set it up again on the battlefield more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If both friendly **^^Twins^^** are within 12&quot; of and visible to each other, pick one of them to use this ability.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove the unit using this ability from the battlefield and set it up on the battlefield more than 9&quot; from all enemy units.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

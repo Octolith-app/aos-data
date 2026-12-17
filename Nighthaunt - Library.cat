@@ -2917,7 +2917,7 @@ For the rest of the turn:
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this **^^Manifestation^^** has 6 **soul points**, pick any number of enemy units within 6&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this **^^Manifestation^^** has 6 **soul points**, pick any number of enemy units within 6&quot; of this **^^Manifestation^^** to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll 6 dice for each target. For each 4+, inflict 1 mortal damage on the target. Then, reset this **^^Manifestation^^**&apos;s **soul points** to 0.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

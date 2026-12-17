@@ -862,7 +862,8 @@ During the battle, instead of making a roll from the list below for a friendly *
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if the total value of your unspent **destiny dice** is exactly 9.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Re-roll all of your unspent **destiny dice**. Then, until the start of your next turn:
 • Friendly **^^Oracles of Fate^^** units have **^^Ward (5+)^^**.
-• Subtract 1 from save rolls for enemy units.</characteristic>
+• Subtract 1 from save rolls for enemy units.
+**Designer&apos;s Note:** *Add together the values shown on each unspent destiny dice to find the total value.*</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

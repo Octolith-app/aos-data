@@ -1819,7 +1819,7 @@ can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^*
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick this unit and all friendly **^^Squig^^** units wholly within 12&quot; of this unit to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls for the targets&apos; **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls for attacks made with the targets&apos; **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -3277,7 +3277,7 @@ Then, on a 5+, the target has **^^Strike-last^^** for the rest of the turn.</cha
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If any attacks made with this unit&apos;s **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, the target unit is **entangled** until the start of your next turn. Halve the Move characteristic of a unit while it is **entangled**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If any attacks made with this unit&apos;s **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Beast-binding Webbing" id="3588-8ea6-b50e-acd" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -6459,7 +6459,7 @@ Then, you can spend 1 **rage dice**. If you do:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit charged this turn, it has **^^Strike-first^^** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit charged this turn, it has has **^^Strike-first^^** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

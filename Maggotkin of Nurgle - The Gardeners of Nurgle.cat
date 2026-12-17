@@ -933,7 +933,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The friendly **Horticulous Slimux** can use his &apos;Cultivating the Garden of Nurgle&apos; this phase even if there are 1 or more friendly **Feculent Gnarlmaws** on the battlefield.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The friendly **Horticulous Slimux** can use his &apos;Cultivating the Garden of Nurgle&apos; ability this phase even if there are 1 or more friendly **Feculent Gnarlmaws** on the battlefield.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

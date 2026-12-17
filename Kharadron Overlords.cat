@@ -1909,7 +1909,7 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
               </attributes>
               <characteristics>
                 <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **Grundstok Gunhaulers** can transport up to 2 friendly **^^Kharadron Overlords Infantry^^** units instead of 1 and with a combined model count of up to 6 instead of 5 (see Battle Traits).</characteristic>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **Grundstok Gunhaulers** can transport up to 2 friendly **^^Kharadron Overlords Infantry^^** units instead of 1 and with a combined model count of up to 6 instead of 5 (see Kharadron Overlords Battle Traits).</characteristic>
               </characteristics>
             </profile>
           </profiles>

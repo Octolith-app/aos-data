@@ -714,7 +714,7 @@ While this unit has 10 or more damage points, the Attacks characteristic of it
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time you make a delusion roll, you can add 1 or subtract 1 from the roll.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time you make a delusion roll, you can add 1 to or subtract 1 from the roll.</characteristic>
           </characteristics>
         </profile>
         <profile name="Glimpse of Delusion" id="510c-b21a-1880-adfd" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
@@ -725,8 +725,8 @@ While this unit has 10 or more damage points, the Attacks characteristic of it
           <characteristics>
             <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
             <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
-            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible enemy model within 18&quot; of this unit to be the target, pick another enemy unit that is visible to the target and within the target&apos;s combat range to be the victim, then make a casting roll of 2D6. You can only pick the target&apos;s unit to be the victim if that unit has 2 or more models.</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Pick 1 of the target&apos;s melee weapons. Immediately resolve combat attacks made with that weapon against the victim.</characteristic>
+            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible enemy model within 18&quot; of this unit to be the target, pick an enemy unit that is visible to the target and within the target&apos;s combat range to be the victim, then make a casting roll of 2D6. You can only pick the target&apos;s unit to be the victim if that unit has 2 or more models.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Pick 1 of the target&apos;s melee weapons. Immediately resolve combat attacks for the target made with that weapon against the victim.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
           </characteristics>
         </profile>
@@ -1353,7 +1353,7 @@ This reaction can be used more than once per phase but only once per command, **
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Crypt Flayers** ability that used the &apos;To Our Liege&apos; ability this turn and is wholly within 9&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Crypt Flayers** unit that used the &apos;To Our Liege&apos; ability this turn and is wholly within 9&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target can immediately move D3&quot; but cannot end that move in combat.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1447,8 +1447,8 @@ This reaction can be used more than once per phase but only once per command, **
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Serfs^^** or **^^Knights^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">• If the target is a **^^Serfs^^** unit, return up to 3 slain models to it.
-• If the target is a **^^Knights^^** unit, return 1 slain model to it.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">• If the target is a **^^Serfs^^** unit, you can return up to 3 slain models to that unit.
+• If the target is a **^^Knights^^** unit, you can return 1 slain model to that unit.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -2407,7 +2407,7 @@ This reaction can be used more than once per phase but only once per command, **
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit from the battlefield and set it up again on the battlefield more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit from the battlefield and set up it again on the battlefield more than 9&quot; from all enemy units.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

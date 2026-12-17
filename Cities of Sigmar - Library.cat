@@ -814,7 +814,7 @@ Add 5 to the target&apos;s control score until the start of your next turn.</cha
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12&quot; of it to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls and wound rolls for the targets&apos; combat attacks for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -7453,7 +7453,7 @@ Cover, Impassable**</description>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 other visible friendly **^^Sigmarite^^** units in combat with any enemy units that are in combat with this unit to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can use **^^Shoot^^** and/or **^^Charge^^** abilitie even if it used a **^^Retreat^^** ability this turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -8633,7 +8633,7 @@ While this unit is within the combat range of a friendly **^^Sigmarite Infantry^
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is **under orders**, roll a dice. On a 3+, pick 1 of the following effects.
 ***Nullshot*:** Subtract 1 from ward rolls for damage points inflicted by attacks made with this unit&apos;s **Godbreaker Cannon** this phase.
 ***Heavy Shot*:** Add 1 to the Rend characteristic of this unit&apos;s **Godbreaker Cannon** this phase.
-***Grapeshot*:** After that **^^Shoot^^** ability has been resolve, if all of the attacks made with this unit&apos;s **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit&apos;s combat range.</characteristic>
+***Grapeshot*:** After that **^^Shoot^^** ability has been resolved, if all of the attacks made with this unit&apos;s **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit&apos;s combat range.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -12094,7 +12094,7 @@ Until the start of your next turn, add 1 to casting rolls for friendly **^^Citie
                         <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                       </attributes>
                       <characteristics>
-                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any HeroPhase</characteristic>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Hero Phase</characteristic>
                         <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
                         <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, ward rolls cannot be made for damage points inflicted on enemy units by this unit&apos;s attacks.</characteristic>
                         <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>

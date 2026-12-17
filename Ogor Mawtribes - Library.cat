@@ -3009,7 +3009,7 @@ Cover, Impassable**</description>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit&apos;s **Sabrefang**, **Gnoblars** and **Trap** are **Mantrapper accomplice** tokens. After setting up this unit on the battlefield for the first time, place all its tokens next to it.
 
-If an enemy unit is destroyed or removed from the battlefield while any of this unit&apos;s **Mantrapper accomplices** are next to it (see the &apos;Just a Little Closer...&apos; ability), remove that **Mantrapper accomplice** from the battlefield.</characteristic>
+If an enemy unit is destroyed or removed from the battlefield while any of this unit&apos;s **Mantrapper accomplices** are next to it remove those **Mantrapper accomplices** from the battlefield.</characteristic>
           </characteristics>
         </profile>
         <profile name="Just a Little Closer..." id="9700-5486-35bc-f5c9" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -4994,7 +4994,7 @@ Add 1 to casting rolls for visible friendly **^^Mawseekers Wizards^^** while the
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18&quot; of it. After you have done so, this **Great Mawpot** is empty.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18&quot; of it. After you have done so, the **Great Mawpot** is empty.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

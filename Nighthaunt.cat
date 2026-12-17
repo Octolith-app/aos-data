@@ -1920,7 +1920,7 @@ Then, roll XD6, where X is the number of **rage dice** spent. This unit can move
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick each enemy **^^Wizard^^** and ^^**Priest^^** within 12&quot; of this unit to be the targets.</characteristic>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3. On a 2+, for the rest of the phase:
 • Subtract 1 from casting rolls and chanting rolls for the targets.
-• Each time any of the targets fails to cast a spell or chant a prayer, inflict 1 mortal damage on the target.</characteristic>
+• Each time any of the targets fails to cast a spell or chant a prayer, inflict 1 mortal damage on that target.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
