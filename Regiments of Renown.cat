@@ -1604,7 +1604,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Regiment of Renown: Big Drogg Fort-kicker" id="a968-112e-fa4a-b71b" hidden="false" import="true" targetId="b93e-b438-841b-f72f" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: Big Drogg Fort-Kicka" id="a968-112e-fa4a-b71b" hidden="false" import="true" targetId="b93e-b438-841b-f72f" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Big Grikk&apos;s Kruleshots" id="8826-8159-bd11-4632" hidden="false" import="true" targetId="f73f-20b6-b89b-a7c2" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Braggit&apos;s Bottle-snatchaz" id="91f2-e165-4f0c-247a" hidden="false" import="true" targetId="e614-f029-2fce-26ce" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Fjori&apos;s Flamebearers" id="1966-d5e3-d80c-d993" hidden="false" import="true" targetId="5074-0a0d-83c1-b701" type="selectionEntry"/>
@@ -5578,7 +5578,7 @@ While every model in the same unit in the Regiment of Renown is contesting the 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: Big Drogg Fort-kicker" id="b93e-b438-841b-f72f" defaultAmount="0" hidden="true" import="true" publicationId="b765-4747-cddc-385e" type="upgrade">
+    <selectionEntry name="Regiment of Renown: Big Drogg Fort-Kicka" id="b93e-b438-841b-f72f" defaultAmount="0" hidden="true" import="true" publicationId="b765-4747-cddc-385e" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="b1c9-9c7f-a13a-bc47" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>

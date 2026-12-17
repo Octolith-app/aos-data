@@ -1443,7 +1443,7 @@
           </modifiers>
         </forceEntryLink>
         <forceEntryLink name="Volt-Klaw&apos;s Enginecoven" id="6684-f20b-3434-53a9" hidden="false" targetId="ffc1-e2cb-f2f0-f72e" type="forceEntry"/>
-        <forceEntryLink name="Big Drogg Fort-kicker" id="cf39-97b2-fd11-c788" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
+        <forceEntryLink name="Big Drogg Fort-Kicka" id="cf39-97b2-fd11-c788" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
         <forceEntryLink name="Big Grikk&apos;s Kruleshots" id="f5bc-384e-2379-ac6e" hidden="false" targetId="a11c-1f80-1875-4639" type="forceEntry"/>
         <forceEntryLink name="Blades of the Hollow King" id="9eeb-5066-41e1-a3e4" hidden="false" targetId="26c8-fdae-c6b6-e347" type="forceEntry"/>
         <forceEntryLink name="Bloodthirsty Shiver" id="29b6-0408-02c2-ed03" hidden="false" targetId="0bd1-a3d9-9fa6-87a1" type="forceEntry"/>
@@ -2800,7 +2800,7 @@
         </forceEntryLink>
         <forceEntryLink name="Veremord&apos;s Shamblers" id="aca0-0082-7ecb-f99e" hidden="false" targetId="c43c-4ed-d97a-b72" type="forceEntry"/>
         <forceEntryLink name="Volt-Klaw&apos;s Enginecoven" id="b256-a797-7e21-ba78" hidden="false" targetId="ffc1-e2cb-f2f0-f72e" type="forceEntry"/>
-        <forceEntryLink name="Big Drogg Fort-kicker" id="3bee-e59d-8047-1008" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
+        <forceEntryLink name="Big Drogg Fort-Kicka" id="3bee-e59d-8047-1008" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
         <forceEntryLink name="Big Grikk&apos;s Kruleshots" id="64db-2c54-47b6-4b11" hidden="false" targetId="a11c-1f80-1875-4639" type="forceEntry"/>
         <forceEntryLink name="Blades of the Hollow King" id="a783-5b69-f344-a12c" hidden="false" targetId="26c8-fdae-c6b6-e347" type="forceEntry"/>
         <forceEntryLink name="Bloodthirsty Shiver" id="db74-9d66-44e9-2389" hidden="false" targetId="0bd1-a3d9-9fa6-87a1" type="forceEntry"/>
@@ -6974,7 +6974,7 @@
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
         </forceEntryLink>
-        <forceEntryLink name="Big Drogg Fort-kicker" id="f9de-cf71-5b46-fff3" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry">
+        <forceEntryLink name="Big Drogg Fort-Kicka" id="f9de-cf71-5b46-fff3" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry">
           <modifiers>
             <modifier field="hidden" type="set" value="false"/>
           </modifiers>
@@ -7353,7 +7353,7 @@
         </modifier>
       </modifiers>
     </forceEntry>
-    <forceEntry name="Big Drogg Fort-kicker" id="10b2-4a3a-8629-90ef" hidden="true">
+    <forceEntry name="Big Drogg Fort-Kicka" id="10b2-4a3a-8629-90ef" hidden="true">
       <categoryLinks>
         <categoryLink name="HERO" id="a3b0-4efe-c915-d477" hidden="false" targetId="6e72-1656-d554-528a"/>
         <categoryLink name="INFANTRY" id="5305-154c-8a0-bd35" hidden="false" targetId="75d6-6995-dfcc-3898"/>
@@ -13899,7 +13899,7 @@
         </forceEntryLink>
         <forceEntryLink name="Veremord&apos;s Shamblers" id="ddf7-4652-3739-ce33" hidden="false" targetId="c43c-4ed-d97a-b72" type="forceEntry"/>
         <forceEntryLink name="Volt-Klaw&apos;s Enginecoven" id="864e-3e22-4473-9b5b" hidden="false" targetId="ffc1-e2cb-f2f0-f72e" type="forceEntry"/>
-        <forceEntryLink name="Big Drogg Fort-kicker" id="0615-aa4b-91ec-ac1e" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
+        <forceEntryLink name="Big Drogg Fort-Kicka" id="0615-aa4b-91ec-ac1e" hidden="false" targetId="10b2-4a3a-8629-90ef" type="forceEntry"/>
         <forceEntryLink name="Big Grikk&apos;s Kruleshots" id="df97-7b02-1457-bd16" hidden="false" targetId="a11c-1f80-1875-4639" type="forceEntry"/>
         <forceEntryLink name="Blades of the Hollow King" id="05a0-078d-b119-ac5a" hidden="false" targetId="26c8-fdae-c6b6-e347" type="forceEntry"/>
         <forceEntryLink name="Bloodthirsty Shiver" id="baef-177e-a317-c9d8" hidden="false" targetId="0bd1-a3d9-9fa6-87a1" type="forceEntry"/>

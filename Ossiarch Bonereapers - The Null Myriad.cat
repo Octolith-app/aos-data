@@ -872,7 +872,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **^^Null Myraid^^** units have **^^Ward (4+)^^** against damage points inflicted by **^^Spell^^** abilities, **^^Prayer^^** abilities and abilities used by **^^Manifestations^^**.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Supernatural Absorbtion" id="7f8d-81db-6b23-823e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Supernatural Absorption" id="7f8d-81db-6b23-823e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>

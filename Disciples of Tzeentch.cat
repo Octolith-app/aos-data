@@ -2251,7 +2251,7 @@ Then, roll a dice. If the roll is the same as any of the dice in the casting rol
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Denizens of the Silver Tower" id="90bb-e246-3385-a581" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Denizens of the Silver Towers" id="90bb-e246-3385-a581" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="64fe-106-7c2b-dd2d" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>

@@ -866,7 +866,7 @@
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Wrathful Rampaging" id="800f-8fa4-8f5b-3bf1" hidden="false" publicationId="b765-4747-cddc-385e" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Wrathful Rampage" id="800f-8fa4-8f5b-3bf1" hidden="false" publicationId="b765-4747-cddc-385e" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>

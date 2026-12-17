@@ -644,7 +644,7 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Entreat Spirit" id="e20c-1cec-3b4e-2c78" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Entreat Spirits" id="e20c-1cec-3b4e-2c78" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Rallying</attribute>

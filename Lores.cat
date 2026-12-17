@@ -29168,7 +29168,7 @@ If you picked a **Dreadful Visage** or **Wheels of Excruciation**, set it up who
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Estatic Furore" id="bd62-98f7-e8e6-8d23" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Ecstatic Furore" id="bd62-98f7-e8e6-8d23" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="2f1e-b352-0f09-f5a3" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="1915-ad4a-6c5c-5c53" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
@@ -29181,7 +29181,7 @@ If you picked a **Dreadful Visage** or **Wheels of Excruciation**, set it up who
             </modifier>
           </modifiers>
           <profiles>
-            <profile name="Estatic Furore" id="5a71-b0da-d1f5-6f0b" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+            <profile name="Ecstatic Furore" id="5a71-b0da-d1f5-6f0b" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
               <attributes>
                 <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
                 <attribute name="Parent Node" typeId="da27-8d61-f955-5031"/>
