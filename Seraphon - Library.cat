@@ -4096,7 +4096,7 @@ Then, **Heal (X)** this unit, where X is the number of models in the target unit
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit in combat with this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit&apos;s **Sotek&apos;s Venomites** is a token. If this unit&apos;s **Sotek&apos;s Venomites** is on the battlefield, roll a D3. On a 1, remove this unit&apos;s **Sotek&apos;s Venomites** from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>

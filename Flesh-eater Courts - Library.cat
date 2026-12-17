@@ -2790,7 +2790,7 @@ While this unit has 10 or more damage points, the Attacks characteristic of it
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
           </characteristics>
         </profile>
-        <profile name="Overflowing Gore" id="7f32-94af-b73d-8879" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Draughts of Delusion" id="7f32-94af-b73d-8879" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>

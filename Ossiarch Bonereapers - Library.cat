@@ -50,7 +50,7 @@
             <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
             <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
             <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible enemy unit within 18&quot; of this unit to be the target, then make a casting roll of 2D6.</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
           </characteristics>
         </profile>
@@ -1142,7 +1142,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, add 1 to the Rend characteristic of the target&apos;s weapons until the start of your next turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1217,7 +1217,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from wound rolls for combat attacks made by enemy units while they are in combat with this unit.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Necrotic Impetus" id="846c-e117-b178-2ddf" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Necrotic Blast" id="846c-e117-b178-2ddf" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -1932,7 +1932,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, add 1 to casting rolls for the target for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -2078,7 +2078,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
         <categoryLink name="FACTION TERRAIN" id="24ba-b3cc-621f-a843" primary="true" targetId="cdd6-ffa1-9b32-4cb8"/>
       </categoryLinks>
       <profiles>
-        <profile name="Deathly Aura" id="12b7-ab68-ac10-6ca3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Deadly Aura" id="12b7-ab68-ac10-6ca3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>

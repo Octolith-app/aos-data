@@ -159,7 +159,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Reaction: Opponent declared a **^^Charge^^** ability for a **^^Hero^^** within 12&quot; of this unit</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is not in combat, it can immediately move 2D6&quot;. It can pass through the combat ranges of enemy units but it must end that move within 1/2&quot; of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**&apos;s **^^Charge^^** ability has no effect.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is not in combat, it can immediately move up to 2D6&quot;. It can pass through the combat ranges of enemy units but it must end that move within ½&quot; of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**&apos;s **^^Charge^^** ability has no effect.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**, **^^Charge^^**, **^^Rampage^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -520,7 +520,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit can use **^^Charge^^** abilities even if it is in combat.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Scion of Slaanesh" id="f1eb-18bc-1827-e173" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="You! Amuse Us!" id="f1eb-18bc-1827-e173" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -2770,7 +2770,7 @@ If they **decline**, for the rest of the turn:
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has not charged this turn, it has **Ward (5+)**</characteristic>
           </characteristics>
         </profile>
-        <profile name="Paragons of Battle" id="bec4-a331-fb54-4d4a" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Dance of the Wailing Blade" id="bec4-a331-fb54-4d4a" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>

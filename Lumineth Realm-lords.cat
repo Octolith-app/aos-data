@@ -1680,15 +1680,15 @@
 • While **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn.
 **Alaithi, Rune of the Mountain**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Each target has **^^Ward (5+)^^**. In addition, the following **enhanced** effects apply:
 • While **Varinor, Rune of Strength** is depicted on your **battle scripture**, the targets&apos; melee weapons have **Anti-charge (+1 Rend)**.
-• While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**,subtract 1 from wound rolls for attacks made by enemy units while they are in combat with any of the targets.
-**Ydriliqi, Rune of the River**: Pick up to 2 friendly **^^Lumineth Realm-lords** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 2 from charge rolls for enemy units while they are within 12&quot; of any of the targets. In addition, the following **enhanced** effects apply:
+• While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**, subtract 1 from wound rolls for attacks made by enemy units while they are in combat with any of the targets.
+**Ydriliqi, Rune of the River**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 2 from charge rolls for enemy units while they are within 12&quot; of any of the targets. In addition, the following **enhanced** effects apply:
 • While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, ignore negative modifiers to hit rolls and wound rolls for attacks made by the targets.
-• If **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can immediately move 3&quot;. They can pass through the combat ranges of enemy units and can end that move in combat.
+• If **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can immediately move up to 3&quot;. They can pass through the combat ranges of enemy units and can end that move in combat.
 **Oreali, Rune of the Wind**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 1 from hit rolls for attacks made by enemy units while they are in combat with any of the targets. In addition, the following **enhanced** effects apply:
 • While **Varinor, Rune of Strength** is depicted on your **battle scripture**, add 4&quot; to each target&apos;s Move characteristic.
 • While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, add 5 to each target&apos;s control score.
 **Thalari, Rune of the Zenith**: Add 2 to casting rolls for friendly **^^Lumineth Realm-lords^^** units. In addition, if you have 4 or more unique runes depicted on your **battle scripture**, add 4&quot; to the Move characteristic of friendly **^^Lumineth Realm-lords^^** units and friendly **^^Lumineth Realm-lords^^** units&apos; attacks score critical hits on unmodified hit rolls of 5+.
-**Designer&apos;s Note**: *We recommend noting the runes you have inscribed in each battle round on a piece of paper to keep track of which are currently depicted on your **battle scripture**. Feel free to note them by type (Strength, River, Mountain etc.), by initial (each has a different first letter) or if you are feeling particularly adventurous, you can try your hand at aelven calligraphy and learn to draw each rune!*</characteristic>
+**Designer&apos;s Note**: *We recommend noting the runes you have inscribed in each battle round on a piece of paper to keep track of which are currently depicted on your **battle scripture**. Feel free to note them by type (Strength, River, Mountain etc.), by initial (each has a different first letter) or, if you are feeling particularly adventurous, you can try your hand at aelven calligraphy and learn to draw each rune!*</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1992,7 +1992,7 @@
                     <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared the &apos;Redeploy&apos; command for a friendly **^^Lumineth Realm‑lords^^** unit wholly within 12&quot; of this unit</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared the &apos;Redeploy&apos; command for a visible friendly **^^Lumineth Realm-lords^^** unit wholly within 12&quot; of this unit</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>

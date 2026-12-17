@@ -703,7 +703,7 @@ Once you have done so, for the rest of the battle, the 3 tree miniatures join to
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is destroyed while it is wholly within 12&quot; of your **Soulpod Grove**, **Heal (10)** your **Soulpod Grove**.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is destroyed while it is wholly within 12&quot; of your **Soulpod Grove**, before removing this unit from the battlefield, **Heal (10)** your **Soulpod Grove**.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

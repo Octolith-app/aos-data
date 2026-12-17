@@ -487,7 +487,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for **^^Blades of Khorne Cavalry^^** units while they are wholly within 12&quot; of this unit.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for friendly **^^Blades of Khorne Cavalry^^** units while they are wholly within 12&quot; of this unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Slaughterous Charge" id="d7c0-d49c-ff0c-f39d" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

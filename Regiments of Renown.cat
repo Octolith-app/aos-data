@@ -5571,7 +5571,7 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If any enemy **^^Heroes^^** were slain this turn by the **Gunnar Brand** in this Regiment of Renown:
 • **Heal (5)** each unit in this Regiment of Renown.
-• Add 1 to the Attacks characteristic of melee weapons used by friendly units in this Regiment of Renown for the rest of the battle.</characteristic>
+• Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -5821,9 +5821,9 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army),Deployment Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Deployment Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Effect: If the **Magister** in the Regiment of Renown has been deployed, set up one of the following **^^Manifestations^^** within 1&quot; of them:
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the **Magister** in the Regiment of Renown has been deployed, set up one of the following **^^Manifestations^^** within 1&quot; of them:
 • 1 **Burning Sigil of Tzeentch**
 • 1 **Tome of Eyes**
 • 1 **Daemonic Simulacrum**</characteristic>
@@ -6988,7 +6988,7 @@ Add 1 to wound rolls for units in this Regiment of Renown while they are contest
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly unit in this Regiment of Renown that charged this turn and has not used any **^^Rampage^^** abilities this turn to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target can move D6&quot;. It must end that move in combat. Then, add 1 to the target&apos;s **momentum points**. After this ability has been resolved, the target cannot use any other **^^Rampage^^** abilities for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
@@ -8707,7 +8707,7 @@ Power&apos; terrain ability to be the target.</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
-        <profile name="Unstoppable Battle Fury" id="8e9a-26f0-33a5-50e9" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+        <profile name="Forceful Command" id="8e9a-26f0-33a5-50e9" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
           <attributes>
             <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
             <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Offensive</attribute>
@@ -9224,7 +9224,7 @@ Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit (
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick another friendly non-**^^Unique^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick 1 of the following effects to apply until the start of your next turn and while the target is wholly within 12&quot; of this unit:
 • You can re-roll run rolls for the target.

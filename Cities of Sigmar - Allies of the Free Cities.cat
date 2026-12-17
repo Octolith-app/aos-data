@@ -3635,7 +3635,7 @@ The unit using this ability and the targets:
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit is **under orders**, each time a shooting attack made by this unit scores a critical hit, subtract 1&quot; from the target unit&apos;s Move characteristic until the start of your next turn (this effect is cumulative). This ability cannot reduce the target unit&apos;s unmodified Move characteristic below half its starting value.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit is **under orders**, each time a shooting attack made by this unit scores a critical hit, subtract 1&quot; from the target unit&apos;s Move characteristic until the start of your next turn (this effect is cumulative). This ability cannot reduce the target unit&apos;s Move characteristic below half its starting value.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -3733,7 +3733,7 @@ The unit using this ability and the targets:
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Allies Drothmasters" id="6001-d560-3da4-70d4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Allied Drothmasters" id="6001-d560-3da4-70d4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>

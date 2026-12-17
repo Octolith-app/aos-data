@@ -656,7 +656,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a model is slain by a friendly **Mawpit**&apos;s &apos;Throat of Ghur&apos; ability, you gain 1 **tasty morsel**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a model is slain by a friendly **Mawpit**&apos;s &apos;Hungry Sinkhole&apos; ability, you gain 1 **tasty morsel**.</characteristic>
           </characteristics>
         </profile>
         <profile name="Trampling Charge" id="82af-ccca-55ab-39ff" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -762,7 +762,7 @@
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Start of Battle Round</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is a Head Butcher, gain 1 **tasty morsel**.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is within 1&quot; of a friendly **Mawpit**, gain 1 **tasty morsel**.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>

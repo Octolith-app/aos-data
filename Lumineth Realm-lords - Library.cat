@@ -1268,7 +1268,7 @@ If Ellathor takes the lead, until the start of your next turn, add the current�
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Movement Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 visible friendly **^^Hurakan^^** units wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly **^^Hurakan^^** unit wholly within 12&quot; of this unit to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, each target can use a **^^Run^^** ability and still use **^^Shoot^^** and/or **^^Charge^^** abilities later in the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1519,7 +1519,7 @@ If Ellathor takes the lead, until the start of your next turn, add the current�
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore negative modifiers to hit rolls and wound rolls for this unit&apos;s attacks.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore negative modifiers to hit rolls and wound rolls for this unit&apos;s combat attacks.</characteristic>
           </characteristics>
         </profile>
         <profile name="Valorous Intervention" id="ad4-642e-e6f1-aa39" hidden="false" typeId="55ac-f837-dded-5872" typeName="Ability (Command)">
@@ -1638,7 +1638,7 @@ If Ellathor takes the lead, until the start of your next turn, add the current�
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Alarith Stoneguard** unit wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **Alarith Stoneguard** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn:
 • Add 1 to the Rend characteristic of the target&apos;s melee weapons.
 • The target cannot make pile-in moves.</characteristic>
