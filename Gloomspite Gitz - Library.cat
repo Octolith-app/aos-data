@@ -4689,6 +4689,7 @@ Cover, Impassable**</description>
         <categoryLink name="GLOOMSPITE GITZ" id="5989-ca7b-2e90-cc65" hidden="false" primary="false" targetId="ce45-cc36-d92e-ef70"/>
         <categoryLink name="DESTRUCTION" id="f0f1-197e-ab60-bd2c" hidden="false" primary="false" targetId="9057-5a29-dda5-3c28"/>
         <categoryLink name="TROGGOTH" id="4331-f030-bc1d-9d81" hidden="false" primary="false" targetId="c824-f471-3b8c-e580"/>
+        <categoryLink name="UNIQUE" id="7dd8-625f-0895-f386" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
       </categoryLinks>
       <constraints>
         <constraint id="6ff2-0b98-f2bb-fc55" field="selections" scope="roster" shared="true" type="max" value="1"/>
@@ -4972,7 +4973,7 @@ are in combat with this unit.
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">5+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
                   </characteristics>

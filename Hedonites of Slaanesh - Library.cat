@@ -3488,7 +3488,7 @@ Cover, Impassable**</description>
               <profiles>
                 <profile name="Steeds&apos; Poisoned Tongues" id="bca3-b168-e166-8ff5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
-                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">8</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
@@ -3763,6 +3763,7 @@ Cover, Impassable**</description>
         <categoryLink name="WARD (6+)" id="878b-583b-6cca-d095" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
         <categoryLink name="WIZARD (1)" id="226d-fc54-2763-2ff8" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
         <categoryLink name="INFANTRY" id="e145-7cdb-7010-abe0" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
+        <categoryLink name="FLY" id="86e4-e67e-51fc-ccbc" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="2c81-0df1-5a04-514b" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

@@ -2642,6 +2642,7 @@ Cover, Impassable**</description>
         <categoryLink name="DESTRUCTION" id="9179-af5b-ea4d-f0d7" hidden="false" primary="false" targetId="9057-5a29-dda5-3c28"/>
         <categoryLink name="OGOR" id="e071-f5f0-8a4b-790d" hidden="false" primary="false" targetId="ddcb-3c91-472f-c35a"/>
         <categoryLink name="OGOR MAWTRIBES" id="c0ed-1923-e8b0-712c" hidden="false" primary="false" targetId="743-1bd8-e3d-ced2"/>
+        <categoryLink name="UNIQUE" id="bb5e-f809-9777-4cf8" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
       </categoryLinks>
       <constraints>
         <constraint id="cef0-accc-07c4-e1a0" field="selections" scope="roster" shared="true" type="max" value="1"/>

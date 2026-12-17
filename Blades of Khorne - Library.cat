@@ -1198,7 +1198,6 @@ Your opponent must resolve combat attacks for the target using the melee weapon 
         <categoryLink name="CHAOS" id="c3d8-9d8f-fd85-d581" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
         <categoryLink name="BLADES OF KHORNE" id="9563-3e45-b1ec-2b41" hidden="false" primary="false" targetId="34e2-3c11-76bc-a2e"/>
         <categoryLink name="INFANTRY" id="8221-2f2d-954-48cd" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
-        <categoryLink name="WARD (5+)" id="4bf9-8129-34d8-c06b" hidden="false" primary="false" targetId="52cc-95fd-6cd3-8f72"/>
         <categoryLink name="BLOODBOUND" id="42b-124a-3271-fff7" hidden="false" primary="false" targetId="971a-1bec-c9dc-f9c4"/>
         <categoryLink name="Legends" id="f9dd-68a2-312e-8b4c" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
       </categoryLinks>
@@ -3401,6 +3400,7 @@ Cover, Impassable**</description>
         <categoryLink name="Legends" id="e94b-51ad-44f2-b69d" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
         <categoryLink name="INFANTRY" id="f516-b224-24d9-d0ed" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
         <categoryLink name="FLY" id="7148-726f-d5e5-0eac" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+        <categoryLink name="WARD (6+)" id="25a4-4a29-8723-39f0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
         <constraint id="fc84-f0d7-bf9c-e34d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>

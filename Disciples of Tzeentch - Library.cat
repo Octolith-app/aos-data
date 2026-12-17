@@ -3184,6 +3184,7 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
         <categoryLink name="DISCIPLES OF TZEENTCH" id="39d8-e5a8-0cd0-124c" hidden="false" primary="false" targetId="d64d-ec64-3cf-cc4"/>
         <categoryLink name="DAEMON" id="1657-ef56-09b0-a1cc" hidden="false" primary="false" targetId="dc0b-e417-51f4-10f0"/>
         <categoryLink name="WIZARD (1)" id="db66-8ae6-257e-a1cf" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
+        <categoryLink name="WARD (6+)" id="93d6-8053-463d-0aba" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
         <constraint id="4d59-2121-a333-2e98" field="selections" scope="roster" shared="true" type="max" value="1"/>
@@ -3292,7 +3293,6 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
     <selectionEntry name="Fluxmaster, Herald of Tzeentch on Disc" id="6cc5-f54c-2ca6-78cf" hidden="false" import="true" publicationId="9dee-a6b2-4b42-bfee" type="unit">
       <categoryLinks>
         <categoryLink name="HERO" id="181e-e775-ef6c-3e5e" hidden="false" primary="true" targetId="6e72-1656-d554-528a"/>
-        <categoryLink name="UNIQUE" id="4b96-2030-c828-3a89" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
         <categoryLink name="CHAOS" id="7942-7d0a-c205-4fdc" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
         <categoryLink name="Legends" id="92a7-8807-457f-e0b0" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
         <categoryLink name="WIZARD (1)" id="ddde-86d3-bf2d-ebb3" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
