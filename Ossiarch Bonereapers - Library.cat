@@ -2347,7 +2347,7 @@ Cover, Unstable**</description>
       <profiles>
         <profile name="Kainan&apos;s Reapers" id="a84e-ba98-4238-3de7" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">8&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">2</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>

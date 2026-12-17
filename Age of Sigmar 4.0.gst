@@ -16773,7 +16773,7 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once.
             <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
             <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
             <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
-            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
           </characteristics>
         </profile>
         <profile name="Phantasmal Translocation" id="425b-721a-d7a1-26d4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -16887,7 +16887,7 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once.
           </attributes>
           <characteristics>
             <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">12&quot;</characteristic>
-            <characteristic name="Health" typeId="d1b9-3068-515-131e">10</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
             <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
           </characteristics>
@@ -17811,7 +17811,7 @@ While the **Tendril of Darkness** is **waxing**, subtract 1 from casting rolls a
           <characteristics>
             <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
             <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
-            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">5+</characteristic>
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
           </characteristics>
         </profile>

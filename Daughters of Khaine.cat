@@ -439,7 +439,7 @@
     </entryLink>
     <entryLink name="Melusai Ironscale" id="a559-1df9-4395-7cfc" hidden="false" import="true" targetId="e2f5-8245-8313-43b2" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="170"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="149b-9cd-52c1-982a" hidden="false" import="true" targetId="9734-20e7-d9c1-322e" type="selectionEntryGroup"/>
@@ -1223,7 +1223,7 @@
     </entryLink>
     <entryLink name="Melusai Ironscale (Scourge of Aqshy)" id="88ec-930c-80e0-f6bd" hidden="false" import="true" targetId="1e3d-3078-af9f-43d8" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="9161-0eed-6386-5b45" hidden="false" import="true" targetId="9734-20e7-d9c1-322e" type="selectionEntryGroup"/>
